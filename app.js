@@ -1,6 +1,6 @@
 (()=>{'use strict';
 const flag95='data:image/webp;base64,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';
-const SITE_VERSION='1.2';
+const SITE_VERSION='1.3';
 document.title='Sixteen Dimensions — Political Compass Test v'+SITE_VERSION;
 const siteVersionPill=document.querySelector('header .pill');
 if(siteVersionPill)siteVersionPill.textContent='Version '+SITE_VERSION;
@@ -259,9 +259,9 @@ function renderCollection995(type){
  const controls=elV8('div','edition-tools995'),search=elV8('input');search.type='search';search.dataset.placeholder995=isBooks?'Search books…':'Search archetypes…';search.placeholder=t995(search.dataset.placeholder995);search.setAttribute('aria-label',search.placeholder);
  controls.append(search);
  let filter=null;
- const positions=['Radical Left','Left Wing','Center','Right Wing','Libertarian','Anarchist','Comparative'];
+ const positions=['Radical Left','Left Wing','Center','Right Wing','Libertarian','Anarchist','Third Position'];
  const shelf=menu996('Book position',['All positions',...positions]),order=menu996('Sort books',['Position','Title','Author','Newest first']);
- if(isBooks){filter=elV8('select');filter.setAttribute('aria-label','Topic');for(const topic of ['All topics',...Object.keys(politicalValues991)]){const opt=elV8('option','',topic);opt.value=topic;filter.append(opt)}controls.append(filter,shelf,order);root.append(elV8('p','r85-note','Position tags are editorial reading guides. Comparative works cover several traditions or analyze a subject historically.'))}
+ if(isBooks){filter=elV8('select');filter.setAttribute('aria-label','Topic');for(const topic of ['All topics',...Object.keys(politicalValues991)]){const opt=elV8('option','',topic);opt.value=topic;filter.append(opt)}controls.append(filter,shelf,order);root.append(elV8('p','r85-note','Position tags show where a book’s main argument sits, as judged by this site. They do not describe everything its author believed.'))}
  const count=elV8('p','r85-note'),grid=elV8('div','edition-grid995');
  const saved=menu996('Reading status',['All books','To read','Read']);saved.id='shelf10';if(isBooks)controls.append(saved);saved.onchange=()=>draw();root.append(controls,count,grid);
  const draw=()=>{
@@ -3148,40 +3148,213 @@ function group85(e){
  if(['Libertarian','Left Wing'].includes(e.position))tag.style.color='#101c25';
  return tag;
 }
+// 1.3 · Shared pieces for the redesigned result sections.
+function ink13(position){return 'color-mix(in srgb,'+(positionColors[position]||'#898989')+(/Anarchist|Far Right/.test(position)?' var(--deep13)':' 74%')+',var(--text))'}
+function tabs13(label,names,run){
+ const bar=elV8('div','tabs13');bar.setAttribute('role','group');bar.setAttribute('aria-label',label);
+ const press=i=>{Array.from(bar.children).forEach((b,j)=>b.setAttribute('aria-pressed',String(i===j)));run(i)};
+ names.forEach((n,i)=>bar.append(action85(n,'',()=>press(i))));bar.press13=press;return bar
+}
+function ringMatch13(value,label){
+ const ring=elV8('div','ring13'),inside=elV8('span');ring.style.setProperty('--match',value);
+ inside.append(elV8('b','',value),elV8('small','',label));ring.append(inside);return ring
+}
+// Organizations and places: one group at a time, with its best match in front.
+function matches13(kind,title,all,scores,filters){
+ const block=$(kind+'85'),body=elV8('div','body13'),party=kind==='party';let group=0;
+ const position=e=>party?e.editorialPosition:placePositionV78(e);
+ const meta=e=>party?[e.country,e.editorialIdeology].filter(Boolean).join(' · '):[e.type==='historical'?String(e.period||'').split(/[(;]/)[0].trim():'',placeIdeologyV781(e,placePositionV78(e))?.entry.name].filter(Boolean).join(' · ');
+ function draw(){
+  const list=scale978(all.filter(filters[group][1]));body.replaceChildren();
+  if(!list.length){body.append(elV8('p','r85-note','No scored entries in this group.'));return}
+  const top=list[0],lead=elV8('article','lead13'),copy=elV8('div','copy13'),why=why996(scores,top);
+  lead.style.setProperty('--ink13',ink13(position(top)));lead.style.setProperty('--tone13',positionColors[position(top)]||'#898989');
+  copy.append(elV8('small','over13',list.length===1?'Only scored profile':'Closest match'),elV8('h3','',top.name),elV8('span','meta13',meta(top)),elV8('span','pos13',position(top)));
+  why.firstChild.textContent='Why this match?';
+  const more=action85('View profile ↗','open13',()=>view85(top,kind));
+  copy.append(more);lead.append(picture85(top,kind),copy,ringMatch13(percent85(top),'match'),why);body.append(lead);
+  if(list.length>1){
+   const rows=elV8('div','rows13'),tail=elV8('div','rows13');
+   list.slice(1,11).forEach((e,i)=>{
+    const row=action85('','row13',()=>view85(e,kind)),text=elV8('span','text13'),bar=elV8('i','bar13');
+    row.style.setProperty('--ink13',ink13(position(e)));row.style.setProperty('--pct',percent85(e));
+    text.append(elV8('strong','',e.name),elV8('small','',meta(e)),bar);
+    row.append(elV8('span','num13',String(i+2)),picture85(e,kind),text,elV8('b','',percent85(e)));(i<6?rows:tail).append(row)
+   });
+   body.append(elV8('h4','','Next closest'),rows);
+   if(tail.children.length){const d=elV8('details','more13');d.append(elV8('summary','','Show '+tail.children.length+' more'),tail);body.append(d)}
+   const fields=elV8('div','fields13');
+   for(const [field,indices] of Object.entries(fields85)){
+    const e=fieldCandidates988(list,kind,indices,scores)[0];if(!e)continue;
+    const tile=action85('','field13',()=>view85(e,kind)),text=elV8('span','text13');
+    tile.style.setProperty('--ink13',ink13(position(e)));
+    text.append(elV8('small','',field),elV8('strong','',e.name));tile.append(picture85(e,kind),text,elV8('b','',percent85(e)));fields.append(tile)
+   }
+   if(fields.children.length)body.append(elV8('h4','','Closest on one topic'),fields);
+   if(list.length>5){
+    const far=elV8('div','far13');far.append(elV8('span','','Furthest from you'));
+    for(const e of list.slice(-3).reverse())far.append(action85(e.name+' · '+percent85(e),'r85-chip',()=>view85(e,kind)));body.append(far)
+   }
+  }
+  const share=action85('Share matches','share13',async()=>{
+   const text=title+' — '+list.slice(0,3).map(e=>e.name+' ('+percent85(e)+')').join(', ');
+   try{if(navigator.share)await navigator.share({title,text});else{await navigator.clipboard.writeText(text);share.textContent='Copied';setTimeout(()=>share.textContent='Share matches',1800)}}
+   catch(err){if(err.name!=='AbortError')window.prompt('Copy your matches',text)}
+  });
+  const foot=elV8('div','foot13');foot.append(elV8('p','r85-note',party?'Each type of organization has its own ranking. Scores are editorial estimates.':'Each group of places has its own ranking. Scores are editorial estimates of institutions and policy, not of everyone who lives there.'),share);body.append(foot)
+ }
+ block.replaceChildren(elV8('h2','',title));
+ if(party){
+  let era=0,type=0;const pick=()=>{group=era*4+type;draw()};
+  const eras=tabs13('Era',['Modern','Historical'],i=>{era=i;pick()}),types=tabs13('Type of organization',orgLabels101.map(n=>n==='Armed Organizations'?'Armed groups':n==='Dynastic Houses'?'Dynasties':n),i=>{type=i;pick()});
+  const bar=elV8('div','bars13');eras.classList.add('small13');bar.append(eras,types);block.append(bar,body);eras.children[0].setAttribute('aria-pressed','true');types.press13(0)
+ }else{const bar=tabs13('Group of places',filters.map(f=>f[0]),i=>{group=i;draw()});block.append(bar,body);bar.press13(0)}
+}
+// Political spectra: a rose whose petals reach as far as each match.
 function renderSpectrum8(ideos){
- const box=$('spectra8'),layout=elV8('div','spLayout'),wheel=elV8('div','spWheel'),list=elV8('div','spList');
+ const box=$('spectra8'),layout=elV8('div','spectra13'),wheel=elV8('div','rose13'),list=elV8('div','list13');
  const used=new Set(),items=ideos.filter(e=>positionColors[e.position]&&e.position!=='Unclassified'&&!used.has(e.position)&&used.add(e.position));
- const hub=elV8('div','spHub'),score=elV8('strong'),title=elV8('span');
- hub.append(score,title);
- const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');
- svg.setAttribute('viewBox','-210 -210 420 420');svg.setAttribute('aria-hidden','true');
- wheel.append(svg,hub);layout.append(wheel,list);
- box.replaceChildren(elV8('h2','','Political spectra'),elV8('p','r85-note','Your closest ideology in each position. Select a segment to see its match or open a row to explore the ideology.'),layout);
- function pick(i){
-  score.textContent=percent85(items[i]);title.textContent=items[i].position;
-  [list,svg].forEach(parent=>Array.from(parent.children).forEach((n,j)=>n.classList.toggle('active',j===i)));
- }
- const pt=(r,a)=>[r*Math.sin(a),-r*Math.cos(a)];
- function arc(a,b,r,R){
-  return 'M'+pt(r,a)+' L'+pt(R,a)+' A'+R+' '+R+' 0 0 1 '+pt(R,b)+' L'+pt(r,b)+' A'+r+' '+r+' 0 0 0 '+pt(r,a)+'Z';
- }
+ const NS='http://www.w3.org/2000/svg',svg=document.createElementNS(NS,'svg');svg.setAttribute('viewBox','-246 -216 492 432');svg.setAttribute('aria-hidden','true');
+ const pt=(r,a)=>(r*Math.sin(a)).toFixed(2)+' '+(-r*Math.cos(a)).toFixed(2),R0=54,R1=166,step=2*Math.PI/(items.length||1);
+ svg.innerHTML='<defs>'+items.map((e,i)=>'<radialGradient id="petal13-'+i+'" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="'+R1+'"><stop offset=".25" style="stop-color:'+ink13(e.position)+'" stop-opacity=".45"/><stop offset="1" style="stop-color:'+ink13(e.position)+'"/></radialGradient>').join('')+'</defs>'+
+  [25,50,75,100].map(p=>'<circle r="'+(R0+(R1-R0)*p/100)+'" class="ringline13"/>').join('');
+ const hub=document.createElementNS(NS,'g');hub.innerHTML='<circle r="45" class="hub13"/><text y="1" class="hubvalue13"></text><text y="20" class="hubtext13">match</text>';
+ const pick=i=>{
+  hub.children[1].textContent=percent85(items[i]);
+  Array.from(list.children).forEach((n,j)=>n.classList.toggle('active',i===j));svg.querySelectorAll('.petal13').forEach((n,j)=>n.classList.toggle('active',i===j))
+ };
  items.forEach((e,i)=>{
-  const ink='color-mix(in srgb,'+positionColors[e.position]+' 72%,var(--text))',num=String(i+1).padStart(2,'0');
-  const mid=2*Math.PI*i/items.length,width=Math.PI/items.length-.027,a=mid-width,b=mid+width,r=80+e.relative978;
-  const g=document.createElementNS(svg.namespaceURI,'g');g.setAttribute('class','spArc');g.style.color=ink;
-  const [x,y]=pt(195,mid);
-  g.innerHTML='<path fill="currentColor" opacity=".14" d="'+arc(a,b,80,180)+'"/><path fill="currentColor" d="'+arc(a,b,80,r)+'"/>'+
-   [100,120,140,160].map(t=>'<path fill="var(--panel)" opacity=".48" d="'+arc(a,b,t,t+1.6)+'"/>').join('')+
-   '<path class="spTip" fill="currentColor" d="'+arc(a,b,182,185)+'"/><text x="'+x+'" y="'+(y+5)+'" text-anchor="middle" fill="var(--text)" font-size="14" font-weight="700">'+num+'</text>';
+  const mid=step*i,half=step/2-.06,r=R0+(R1-R0)*Math.max(.04,e.relative978/100)-5,g=document.createElementNS(NS,'g'),x=Math.sin(mid)*181,y=-Math.cos(mid)*187,words=e.position.split(' ');
+  g.setAttribute('class','petal13');g.style.setProperty('--ink13',ink13(e.position));g.style.setProperty('--delay13',i*55+'ms');
+  const side=Math.abs(x)<30?'middle':x>0?'start':'end';
+  g.innerHTML='<path class="hit13" d="M'+pt(R0,mid-step/2)+'L'+pt(R1+4,mid-step/2)+'A'+(R1+4)+' '+(R1+4)+' 0 0 1 '+pt(R1+4,mid+step/2)+'L'+pt(R0,mid+step/2)+'Z"/>'+
+   '<path class="leaf13" fill="url(#petal13-'+i+')" style="stroke:'+ink13(e.position)+'" d="M'+pt(R0+4,mid-half*.72)+'L'+pt(r,mid-half)+'A'+r+' '+r+' 0 0 1 '+pt(r,mid+half)+'L'+pt(R0+4,mid+half*.72)+'A'+(R0+4)+' '+(R0+4)+' 0 0 0 '+pt(R0+4,mid-half*.72)+'Z"/>'+
+   '<text text-anchor="'+side+'" x="'+x.toFixed(1)+'" y="'+(y+(words.length>1?-3:6)-(i?0:9)).toFixed(1)+'">'+words.map((w,j)=>'<tspan x="'+x.toFixed(1)+'"'+(j?' dy="19"':'')+'>'+w+'</tspan>').join('')+'</text>';
   svg.append(g);
-  const row=action85('','spRow',()=>view85(e,'ideology')),name=elV8('span','spName');
-  name.append(elV8('b','',e.position),elV8('small','',e.name));
-  row.style.setProperty('--ink',ink);row.style.setProperty('--pct',percent85(e));
-  row.append(elV8('span','spIndex',num),name,elV8('span','spValue',percent85(e)));list.append(row);
-  g.onclick=row.onfocus=()=>pick(i);
-  g.onpointerenter=row.onpointerenter=ev=>{if(ev.pointerType==='mouse')pick(i)};
+  const row=action85('','spot13',()=>view85(e,'ideology')),text=elV8('span','text13');
+  row.style.setProperty('--ink13',ink13(e.position));row.style.setProperty('--pct',percent85(e));
+  text.append(elV8('small','',e.position),elV8('strong','',e.name),elV8('i','bar13'));row.append(text,elV8('b','',percent85(e)));list.append(row);
+  g.onclick=row.onfocus=()=>pick(i);g.onpointerenter=row.onpointerenter=ev=>{if(ev.pointerType==='mouse')pick(i)}
  });
- if(items.length)pick(0);
+ svg.append(hub);wheel.append(svg);layout.append(wheel,list);
+ box.replaceChildren(elV8('h2','','Political spectra'),elV8('p','r85-note','Your closest ideology in each part of the spectrum. A longer petal means a closer match. Select a row to read about the ideology.'),layout);
+ if(items.length)pick(0)
+}
+// Family trees: every branch is a column that grows from the same root.
+function trees13(rows,near){
+ const root=$('tree998'),area=elV8('div','tree13'),names=t=>t.flatMap(v=>v.split('|'));
+ function node(name,main=false){
+  const entry=lookup94.get(name),row=rows.find(e=>e.name===name),item=action85('',main?'node13 root13':'node13',()=>openV8Profile(entry,'ideology')),text=elV8('span','text13');
+  item.style.setProperty('--ink13',ink13(entry.position));item.style.setProperty('--tone13',positionColors[entry.position]||'#898989');
+  text.append(elV8('strong','',name));if(name===near?.name){item.classList.add('near13');text.append(elV8('small','','Closest to you'))}
+  item.append(text);if(row){item.style.setProperty('--pct',percent85(row));item.append(elV8('b','',percent85(row)),elV8('i','bar13'))}
+  return item
+ }
+ const draw=i=>{
+  const [head,...chains]=trees998[i],kids={};
+  for(const chain of chains){let at=kids;for(const name of chain.split('|'))at=at[name]??={}}
+  const branches=elV8('div','branches13');
+  const grow=(map,to)=>{for(const [name,sub] of Object.entries(map)){const li=elV8('div','leafline13');li.append(node(name));if(Object.keys(sub).length){const nest=elV8('div','nest13');grow(sub,nest);li.append(nest)}to.append(li)}};
+  const size=map=>Object.values(map).reduce((n,sub)=>n+1+size(sub),0),entries=Object.entries(kids),columns=Array.from({length:Math.min(innerWidth<=720?1:3,entries.length)},()=>({kids:{},rows:0}));
+  for(const [name,sub] of entries){const col=columns.reduce((a,b)=>b.rows<a.rows?b:a);col.kids[name]=sub;col.rows+=1+size(sub)}
+  for(const c of columns){const col=elV8('div','nest13 branch13');grow(c.kids,col);branches.append(col)}
+  area.replaceChildren(node(head,true),branches)
+ };
+ const bar=tabs13('Ideological family',trees998.map(t=>t[0]),draw);
+ root.replaceChildren(elV8('h2','','Ideological family trees'),elV8('p','r85-note','See how broad traditions branched into others. Real histories overlap more than a tree can show. Percentages are your matches, and any name opens its profile.'),bar,area);
+ bar.press13(Math.max(0,trees998.findIndex(t=>names(t).includes(near?.name))))
+}
+function compare94(root,left,lk,right,rk){
+ root.replaceChildren();
+ if(!right){root.append(elV8('p','','Try a different name.'));return}
+ const a=model94(left,lk),b=model94(right,rk),key=Object.fromEntries(keys.map((k,i)=>[k,a.v[i]]));
+ const common=keys.map((k,i)=>i).filter(i=>Number.isFinite(a.v[i])&&Number.isFinite(b.v[i]));
+ const summary=elV8('div','versus13');
+ function side(e,k,m){
+  const card=elV8('div','side13');
+  if(k==='self')card.append(elV8('span','you13','You'));
+  else if(k==='ideology'){const dot=elV8('span','you13',e.name.split(/[\s-]+/).map(w=>w[0]).join('').slice(0,2).toUpperCase());dot.style.background=positionColors[e.position]||'#898989';card.append(dot)}
+  else card.append(picture85(e,k));
+  const info=elV8('div');info.append(elV8('strong','',k==='self'?'Your result':e.name),elV8('small','',k==='self'?e.position:k==='country'?placePositionV78(e):e.editorialIdeology||e.comparisonIdeology||e.position));
+  card.append(info);return card
+ }
+ const directoryOnly=[left,right].some(e=>e.category101&&!entryCount986(e)),self=lk==='self'||rk==='self';
+ const distance=lk==='self'?entryDistance986(key,right,rk):rk==='self'?entryDistance986(Object.fromEntries(keys.map((k,i)=>[k,b.v[i]])),left,lk):dist(key,b.v,false);
+ const value=!directoryOnly&&common.length>=4&&Number.isFinite(distance)?matchPercent(distance).toFixed(0)+'%':'—';
+ summary.append(side(left,lk,a),ringMatch13(value,'similar'),side(right,rk,b));root.append(summary);
+ if(directoryOnly){root.append(P10('This comparison includes a directory-only organization. There is no independent score for a match percentage.'));return}
+ const gap=i=>Math.abs(a.v[i]-b.v[i]),order=common.slice().sort((i,j)=>gap(i)-gap(j));
+ if(common.length<4)root.append(elV8('p','note94','Too few shared scores for a percentage. '+(right.catalogBiography||right.role||right.description||'')));
+ else{
+  const facts=elV8('div','facts13');
+  for(const [title,ids] of [['You agree most on',order.slice(0,3)],['You differ most on',order.slice(-3).reverse()]]){
+   const box=elV8('div');box.append(elV8('small','',self?title:title.replace('You','They')));for(const i of ids)box.append(elV8('span','',dims[keys[i]].name));facts.append(box)
+  }
+  root.append(facts)
+ }
+ const who=[lk==='self'?'You':left.name,rk==='self'?'You':right.name],legend=elV8('div','legend13'),grid=elV8('div','axes13');
+ who.forEach((n,i)=>legend.append(elV8('span',i?'them13':'me13',n)));
+ const format=n=>Number.isFinite(n)?(n>0?'+':'')+n.toFixed(1):'—';
+ for(const [i,k] of keys.entries()){
+  const d=dims[k],cell=elV8('div','axis13'),head=elV8('div','head13'),track=elV8('div','track13'),x=a.v[i],y=b.v[i],both=Number.isFinite(x)&&Number.isFinite(y);
+  head.append(elV8('strong','',d.name));if(both){const g=gap(i),tag=elV8('small',g<=2.5?'near':g>=8?'far':'',g<=2.5?'Close':g.toFixed(1)+' apart');head.append(tag)}
+  if(both){const span=elV8('i','span13');span.style.left=50+Math.min(x,y)*5+'%';span.style.width=gap(i)*5+'%';track.append(span)}
+  for(const [n,cls] of [[x,'me13'],[y,'them13']])if(Number.isFinite(n)){const dot=elV8('i','dot13 '+cls);dot.style.left=50+n*5+'%';track.append(dot)}
+  track.setAttribute('role','img');track.setAttribute('aria-label',who[0]+' '+format(x)+', '+who[1]+' '+format(y));
+  const nums=elV8('div','nums13');nums.append(elV8('b','me13',format(x)),elV8('b','them13',format(y)));head.append(nums);
+  cell.append(head,track,ends107(d));grid.append(cell)
+ }
+ root.append(legend,grid,elV8('small','note94',(self?'The percentage uses the same weights as your results. ':'All shared axes count equally. ')+'A dash means no estimate.'))
+}
+// Government simulator
+function simulation10(s){
+ const root=$('gov998'),config=[
+  ['Constitution',['Civil liberties charter','Balanced constitutional review','Executive emergency powers'],'authority'],
+  ['Legislature',['Regional assembly','Two elected chambers','National assembly'],'centralization'],
+  ['Executive',['Council executive','Cabinet executive','Strong presidency'],'authority'],
+  ['Elections',['Referendums','Representative elections','Indirect selection'],'democracy'],
+  ['Trade',['Protective tariffs','Selective tariffs','Global markets'],'economy'],
+  ['Economy',['Public enterprises','Mixed ownership','Private enterprise'],'ownership'],
+  ['Diplomacy',['National interests abroad','Selective involvement','Non-intervention'],'world'],
+  ['Civil rights',['Strict warrants','Judicial oversight','Expanded surveillance'],'privacy'],
+  ['Education',['Local curricula','National standards with local options','Uniform national curriculum'],'centralization']
+ ],origin=config.map(([,,k])=>{const n=(k==='authority'?-1:1)*s[k];return n<-2?0:n>2?2:1}),choice=origin.slice();
+ const wide=elV8('div','gov13'),controls=elV8('div','rules13'),panel=elV8('div','state13');panel.setAttribute('aria-live','polite');
+ const switches=config.map(([label,options],i)=>{
+  const row=elV8('div','rule13'),set=elV8('div','choice13');set.setAttribute('role','group');set.setAttribute('aria-label',label);
+  options.forEach((o,j)=>set.append(action85(o,'',()=>{choice[i]=j;draw()})));row.append(elV8('strong','',label),set);controls.append(row);return set
+ });
+ const spending=['Social protection','Education','Defense','Other services'],tones=['#3fae93','#6f8ff0','#d9697c','#d79a45'],budget=elV8('div','rule13 money13');budget.append(elV8('strong','','Budget'));
+ const inputs=spending.slice(0,3).map((n,i)=>{
+  const l=elV8('label'),x=elV8('input'),line=elV8('span'),out=elV8('b');x.type='range';x.min=0;x.max=80;x.style.setProperty('--tone13',tones[i]);
+  line.append(document.createTextNode(n),out);l.append(line,x);budget.append(l);x.out13=out;x.oninput=draw;return x
+ });
+ controls.append(budget);
+ function draw(){
+  switches.forEach((set,i)=>Array.from(set.children).forEach((b,j)=>{b.setAttribute('aria-pressed',String(choice[i]===j));b.classList.toggle('mine13',origin[i]===j)}));
+  inputs.forEach((x,i)=>{x.max=100-inputs.reduce((n,y,j)=>n+(i===j?0:+y.value),0);x.style.setProperty('--fill13',(+x.max?x.value/x.max*100:0)+'%');x.out13.textContent=x.value+'%'});
+  const share=inputs.map(x=>+x.value);share.push(100-share.reduce((x,y)=>x+y,0));
+  const [law,assembly,executive,vote,trade,economy,abroad,rights,school]=choice,word=i=>config[i][1][choice[i]],low=i=>word(i).toLowerCase();
+  const name=['Decentralized','Balanced','Centralized'][assembly]+' '+['council','cabinet','presidential'][executive]+' '+['direct democracy','democracy','republic'][vote];
+  const same=choice.filter((c,i)=>c===origin[i]).length,bar=elV8('div','spend13'),key=elV8('div','key13');
+  share.forEach((v,i)=>{const p=elV8('i');p.style.cssText='background:'+tones[i]+';flex:'+v+' 0 0';if(v)bar.append(p);const t=elV8('span','',spending[i]);t.style.setProperty('--tone13',tones[i]);t.append(elV8('b','',v+'%'));key.append(t)});
+  const facts=elV8('dl','facts13b');
+  for(const [title,text] of [
+   ['Power',['Local governments make most decisions.','National and regional governments share power.','The national government makes most decisions.'][assembly]+' '+['An elected council runs the government.','A cabinet answers to the legislature.','A president runs the government.'][executive]],
+   ['Laws',vote===0?'Voters can approve or reject laws themselves.':vote===1?'Elected representatives write the laws.':'Officials are chosen indirectly, so voters have less say.'],
+   ['Rights',law===0&&rights===2?'Broad surveillance would face challenges under the liberties charter.':['A liberties charter limits what the state can do.','Courts weigh public safety against individual rights.','The executive can use emergency powers.'][law]+' '+['Police need strict warrants.','Judges oversee surveillance.','Surveillance powers are broad.'][rights]],
+   ['Economy',['Public enterprises lead the economy.','Public and private companies work side by side.','Private companies lead the economy.'][economy]+' '+['Tariffs protect local producers.','Tariffs protect selected industries.','Goods move freely across borders.'][trade]],
+   ['Abroad',['The country acts abroad to defend its interests.','The country gets involved selectively.','The country stays out of foreign conflicts.'][abroad]],
+   ['Schools',school===2&&assembly===0?'Regional assemblies would have to carry out one national curriculum.':['Communities choose what schools teach.','Schools follow national standards with local options.','Every school follows the same curriculum.'][school]]
+  ])facts.append(elV8('dt','',title),elV8('dd','',text));
+  const badge=elV8('span','same13',same===9?'Matches your answers':same+' of 9 choices match your answers');
+  const reset=action85('Reset to my answers','reset13',restore);reset.disabled=same===9&&!touched();
+  panel.replaceChildren(elV8('small','over13','Your government'),elV8('h3','',name),badge,elV8('h4','','Public spending'),bar,key,facts,reset)
+ }
+ const start=()=>[Math.round(30-s.welfare*1.8),22,Math.round(15+s.military)],touched=()=>inputs.some((x,i)=>+x.value!==start()[i]);
+ function restore(){origin.forEach((x,i)=>choice[i]=x);inputs.forEach(x=>x.max=100);start().forEach((v,i)=>inputs[i].value=v);draw()}
+ wide.append(controls,panel);
+ root.replaceChildren(elV8('h2','','Government simulator'),elV8('p','r85-note','This government starts from your answers. Change any rule or budget slider to see what happens. A dot marks the option closest to your result.'),wide);restore()
 }
 // The compass uses two raw quiz axes, independent of catalog matches and priority weights.
 const neutral982=2;
@@ -3300,32 +3473,17 @@ function identity998(s,rows){
  root.append(E('h3','','Your political profile'),stats,tile('Political extremity',extent.toFixed(1)+' / 100'),note('Extremity measures average distance from the center of all 16 scales. Conviction here means distance from neutral. Mixed answers can also produce a low score.'));
  const gov=$('gov998'),g=grid();cabinet998(s).forEach(([title,value])=>g.append(tile(title,value)));
  gov.replaceChildren(E('h2','','Your hypothetical government'),note('One possible institutional design based on your axis scores. Values from −2 to +2 use the middle option.'),g);
- const tree=$('tree998'),sel=E('select','choose998'),area=E('div','treeview998');
- sel.setAttribute('aria-label','Ideological family');
- const names=t=>t.flatMap(v=>v.split('|'));
- const near=rows.find(r=>trees998.some(t=>names(t).includes(r.name)));
- trees998.forEach((t,i)=>{const op=E('option','',t[0]);op.value=i;sel.append(op)});
- sel.value=String(Math.max(0,trees998.findIndex(t=>names(t).includes(near?.name))));
- function branch(name){
-  const entry=lookup94.get(name),item=action85(name,'secondary',()=>openV8Profile(entry,'ideology'));
-  const match=rows.find(e=>e.name===name);if(match)item.append(E('small','',percent85(match)));
-  if(name===near?.name)item.classList.add('closest998');return item
- }
- sel.onchange=()=>{
-  const [head,...chains]=trees998[+sel.value];area.replaceChildren(branch(head));
-  const branches=E('div','branches998');area.append(branches);
-  for(const chain of chains){const line=E('div','chain998');chain.split('|').forEach((v,i)=>{if(i)line.append(E('span','','→'));line.append(branch(v))});branches.append(line)}
- };sel.onchange();
- tree.replaceChildren(E('h2','','Ideological family trees'),note('Explore broad traditions, offshoots and influences. Branches simplify overlapping histories. Select any name to read its profile.'),note('Closest model represented in these trees · '+near.name),sel,area);
+ trees13(rows,rows.find(r=>trees998.some(t=>t.flatMap(v=>v.split('|')).includes(r.name))));
  const lib=$('booksResult995'),shelves=E('div','edition-grid995');
  const topics={economy:'Economy',ownership:'Economy',markets:'Economy',welfare:'Economy',centralization:'Structure',democracy:'Representation',authority:'Control',privacy:'Control',justice:'Control',military:'Geopolitics',world:'Geopolitics',religion:'Society',society:'Society',immigration:'Nation',innovation:'Technology',environment:'Technology'};
  const interests=[...new Set(order.map(k=>topics[k]))],rank=b=>interests.indexOf(b[3]);
  const ranked=books995.slice().sort((a,b)=>rank(a)-rank(b)),chosen=[];
- for(const pos of [first.position,'Comparative','other']){
-  const candidates=ranked.filter(b=>!chosen.includes(b)&&(pos==='other'?![first.position,'Comparative'].includes(b[5]):b[5]===pos));
+ const contrast=first.position==='Center'?'Left Wing':'Center';
+ for(const pos of [first.position,contrast,'other']){
+  const candidates=ranked.filter(b=>!chosen.includes(b)&&(pos==='other'?![first.position,contrast].includes(b[5]):b[5]===pos));
   const book=candidates.find(b=>!chosen.some(c=>c[3]===b[3]))||candidates[0]||ranked.find(b=>!chosen.includes(b));chosen.push(book);shelves.append(bookCard995(book))
  }
- lib.replaceChildren(E('h2','','Reading for your result'),note('Selected from your most pronounced topics, with comparative reading and another political perspective.'),shelves,action85('Explore all '+books995.length+' books','secondary',()=>openDirectory995('books')));
+ lib.replaceChildren(E('h2','','Reading for your result'),note('Selected from your most pronounced topics, with books from two other political perspectives.'),shelves,action85('Explore all '+books995.length+' books','secondary',()=>openDirectory995('books')));
  history998(s,first)
 }
 let saved998=[];
@@ -3517,6 +3675,7 @@ function sections85(scores){
  dashboard103(scores,first,ideos,figures,places,parties,compass);
 }
 function comparison85(kind,title,all,scores,filters){
+ if(kind!=='figure')return matches13(kind,title,all,scores,filters);
  const block=$(kind+'85'),tabs=elV8('div');let body;
  block.replaceChildren(elV8('h2','',title));
  function draw(index){
@@ -4110,48 +4269,6 @@ function picker94(root,initial,changed){
  type.onchange=()=>{search.value='';fill()};search.oninput=fill;select.onchange=()=>changed(read());
  bar.append(type,search,select);root.append(bar);fill();
 }
-function compare94(root,left,lk,right,rk){
- root.replaceChildren();
- if(!right){root.append(elV8('p','','Try a different name.'));return}
- const a=model94(left,lk),b=model94(right,rk);
- const key=Object.fromEntries(keys.map((k,i)=>[k,a.v[i]]));
- const common=keys.map((k,i)=>i).filter(i=>Number.isFinite(a.v[i])&&Number.isFinite(b.v[i]));
- const summary=elV8('div','summary94');
- function side(e,k,m){
-  const card=elV8('div','side94');
-  if(k!=='self'&&k!=='ideology')card.append(picture85(e,k));
-  const info=elV8('div');
-  info.append(elV8('strong','',e.name),elV8('small','',k==='self'?e.position:k==='country'?placePositionV78(e):e.editorialIdeology||e.comparisonIdeology||e.position),elV8('small','',m.note));
-  card.append(info);return card;
- }
- const match=elV8('div','match94');const directoryOnly101=[left,right].some(e=>e.category101&&!entryCount986(e));
- const distance=lk==='self'?entryDistance986(key,right,rk):rk==='self'?entryDistance986(Object.fromEntries(keys.map((k,i)=>[k,b.v[i]])),left,lk):dist(key,b.v,false);
-  match.append(elV8('small','',lk==='self'||rk==='self'?'Result similarity':'Direct similarity'),elV8('b','',!directoryOnly101&&common.length>=4&&Number.isFinite(distance)?matchPercent(distance).toFixed(0)+'%':'—'),elV8('small','',directoryOnly101?'Directory only':close976(key,b)||'No shared axes'));
- summary.append(side(left,lk,a),match,side(right,rk,b));root.append(summary);
- if(directoryOnly101){root.append(P10('This comparison includes a directory-only organization. There is no independent score for a match percentage.'));return}if(common.length<4){
-  root.append(elV8('p','note94','Too few shared scores for a percentage. '+(right.catalogBiography||right.role||right.description||'')));
- }else{
-  const order=common.slice().sort((i,j)=>Math.abs(a.v[i]-b.v[i])-Math.abs(a.v[j]-b.v[j]));
-  root.append(elV8('p','note94','Closest on '+dims[keys[order[0]]].name+' · Largest gap on '+dims[keys[order[order.length-1]]].name+(lk==='self'||rk==='self'?' · Uses the same category and evidence weights as your results.':' · Equal weights on mutually available axes.')));
- }
- const grid=elV8('div','duo94');
- for(const [i,k] of keys.entries()){
-  const d=dims[k],cell=elV8('div','axis94'),heading=elV8('div','spread94');
-  const format=n=>Number.isFinite(n)?(n>0?'+':'')+n.toFixed(1):'—';
-  heading.append(elV8('strong','',d.name),elV8('b','',format(a.v[i])),elV8('b','',format(b.v[i])));
-  const ends=ends107(d);
-  cell.append(heading);
-  for(const val of [a.v[i],b.v[i]]){
-   const track=elV8('div','rail94');
-   if(Number.isFinite(val)){
-    const fill=elV8('i');fill.style.left=Math.min(50,50+val*5)+'%';fill.style.width=Math.abs(val*5)+'%';fill.style.background=tone107(d,val);track.append(fill);
-   }else track.classList.add('empty94');
-   cell.append(track);
-  }
-  cell.append(ends);grid.append(cell);
- }
- root.append(grid,elV8('small','note94','Negative scores lean left on each scale. A dash means no estimate. The upper bar represents '+left.name+'.'));
-}
 function mount94(scores,compass){
  result94={...scores};
  const root=$('compare94'),out=elV8('div','output94');
@@ -4257,10 +4374,10 @@ function ranking96(figures,scores=result94){
   grid.replaceChildren();
   const eligible=entries.filter(x=>select.value===modes[0]||x.field===select.value);
   scale978(groups97(eligible.map(({e,field})=>({...e,field})))).slice(0,10).forEach((e,i)=>{
-   const field=e.field+' · '+entryCount986(e)+'/16 entry-specific axes'+(!figureEligible988(e)?' · Limited data':'');
+   const field=[e.field==='Other'?figureRole(e):e.field,close976(scores,e)+(figureEligible988(e)?'':' · limited data')].filter(Boolean).join(' · ');
    const row=action85('','person96',()=>view85(e,'figure')),meta=elV8('span','info96'),bar=elV8('span','rail96');
    row.style.setProperty('--match',percent85(e));
-   meta.append(elV8('strong','',e.name),elV8('small','',e.field==='Other'?figureRole(e):e.field),elV8('small','',field),elV8('small','close976',close976(scores,e)),bar);
+   meta.append(elV8('strong','',e.name),elV8('small','',field),bar);
    row.append(elV8('span','num96',String(i+1).padStart(2,'0')),picture85(e,'figure'),meta,elV8('b','',percent85(e)));if(!e.peers97.length)grid.append(row);
    else{
     const wrap=elV8('div','ties97'),details=elV8('details'),more=elV8('div','more97');
@@ -5148,6 +5265,72 @@ for(const [name,wiki,country,year,editorialIdeology,position,organizationType,hi
   partyLogos845[wiki]=art
  }
 }
+// 1.3 · Five historical countries, fifteen organizations and three figures. Scores use the displayed convention
+// (positive authority = liberty, positive world = non-interventionist) and are applied after the common conversion.
+const final13=[];
+{
+ const svg=(w,h,body)=>'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="${w*4}" height="${h*4}" viewBox="0 0 ${w} ${h}">${body}</svg>`);
+ const box=(x,y,w,h,f)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`;
+ const star=(cx,cy,r)=>'M'+[0,2,4,1,3].map(i=>{const a=i*Math.PI*.4-Math.PI/2;return (cx+r*Math.cos(a)).toFixed(2)+' '+(cy+r*Math.sin(a)).toFixed(2)}).join('L')+'Z';
+ const checks=Array.from({length:25},(_,i)=>box(33+(i%5)*4.8,17+Math.floor(i/5)*5.2,4.8,5.2,i%2?'#d31f2b':'#fff')).join('');
+ const towers=[[45,14,9],[32,24,7],[58,24,7],[21,31,6],[69,31,6]].map(([x,y,w])=>`<path d="M${x} ${y}q${w*.75} 9 ${w*.5} ${46-y}h${-w}q${-w*.25} ${y-37} ${w*.5} ${y-46}z"/>`).join('');
+ const petals=Array.from({length:8},(_,i)=>`<path d="M45 30L49 12 45 7 41 12z" transform="rotate(${i*45} 45 30)"/>`).join('');
+ const wiki=n=>'https://en.wikipedia.org/wiki/'+encodeURIComponent(n.replaceAll(' ','_'));
+ for(const [name,page,period,idea,continent102,leader,description,v,note,flag] of [
+  ['Independent State of Croatia','Independent State of Croatia','1941–1945','Clerical Fascism','Europe','Ante Pavelić','Germany and Italy set up this puppet state after invading Yugoslavia in 1941. Ante Pavelić’s fascist Ustaše movement ruled it and carried out genocide against Serbs, Jews and Roma, including at the Jasenovac camp. It collapsed in May 1945.',[-7,-10,9,-7,2,-6,9,10,10,9,10,8,2,-1,2,9],'Simplified flag without the Ustaše emblem',
+   svg(90,60,box(0,0,90,20,'#d31f2b')+box(0,20,90,20,'#fff')+box(0,40,90,20,'#1f3c88')+checks+'<rect x="33" y="17" width="24" height="26" fill="none" stroke="#7d1018" stroke-width="1"/>')],
+  ['Sasanian Empire','Sasanian Empire','224–651','Imperial Monarchism','Asia','Khosrow I','The Sasanians overthrew the Parthians in 224 and ruled Iran and Mesopotamia for four centuries. They made Zoroastrianism the state religion and fought long wars with Rome and Byzantium. Khosrow I reformed taxes and the army. Arab Muslim armies ended the empire in 651.',[-2,-8,8,-5,1,-3,6,10,8,4,4,8,0,1,5,8],'Based on descriptions of the Derafsh Kaviani, the royal standard',
+   svg(90,60,box(0,0,90,60,'#6a1b4d')+box(4,4,82,52,'#8b2a63')+`<g fill="#f3c24a">${petals}<circle cx="45" cy="30" r="8"/></g><circle cx="45" cy="30" r="4" fill="#6a1b4d"/>`)],
+  ['Kievan Rus’','Kievan Rus\'','c. 882–1240','Dynastic Monarchism','Europe','Yaroslav the Wise','Rurikid princes ruled this federation of East Slavic, Norse and Finnic peoples from Kyiv. Volodymyr the Great adopted Orthodox Christianity in 988, and Yaroslav the Wise issued a law code that used fines more than executions. Rivalry among princes weakened it before the Mongols sacked Kyiv in 1240.',[4,-4,6,-3,4,1,-6,6,1,0,-1,7,-1,0,6,7],'Trident of Volodymyr the Great on a plain field',
+   svg(90,60,box(0,0,90,60,'#a3192b')+'<path d="M31 11V45H59V11M31 11L38 24V37H52V24L59 11M45 11V53" fill="none" stroke="#f6cf3f" stroke-width="3.600" stroke-linejoin="round"/>')],
+  ['Songhai Empire','Songhai Empire','c. 1464–1591','Imperial Monarchism','Africa','Askia Muhammad','Sunni Ali built the largest state in West Africa’s history from the city of Gao, taking Timbuktu in 1468. Askia Muhammad organized its provinces, standardized trade measures and promoted Islam and scholarship. A Moroccan army with firearms defeated the empire in 1591.',[5,-6,6,-6,1,-1,6,9,6,3,-1,7,0,2,3,9],'No flag is recorded. Illustration of a Sahelian mosque',
+   svg(90,60,box(0,0,90,60,'#e4b660')+box(0,47,90,13,'#9c5f2a')+'<path d="M22 47V30l5-6 5 6v4h8V20l5-8 5 8v14h8v-4l5-6 5 6v17z" fill="#7a4319"/><g stroke="#4c270d" stroke-width="1.500"><path d="M37 24h16M37 29h16M24 34h6M60 34h6"/></g>')],
+  ['Khmer Empire','Khmer Empire','802–1431','Divine Kingship','Asia','Jayavarman VII','Jayavarman II declared himself a universal ruler in 802. Later kings built Angkor, a city fed by large reservoirs and canals, and the temple of Angkor Wat. Jayavarman VII adopted Buddhism and built roads and hospitals. Ayutthaya captured Angkor in 1431.',[1,-7,7,-4,-3,-4,6,10,6,3,1,9,3,3,1,7],'No flag is recorded. Illustration of Angkor Wat',
+   svg(90,60,box(0,0,90,60,'#8f1d2c')+`<g fill="#f5e3b8">${towers}`+box(12,44,66,5,'#f5e3b8')+box(8,50,74,4,'#f5e3b8')+'</g>')]
+ ]){
+  if(placeProfiles.some(p=>p.name===name))throw Error('1.3 place exists: '+name);
+  const position=lookup94.get(idea).position,e={name,wiki:page,type:'historical',period,ideology102:idea,continent102,description,v:v.slice(),position,archetype:'editorial',credit109:[note+' · drawn for this site',wiki(page)]};
+  placeProfiles.push(e);v786PlacePositions[name]=position;v786PlaceIdeologies[name]=idea;v786PlaceFigures[name]=leader;flags105[name]=flag;final13.push([e,v])
+ }
+ const badge=(text,bg,fg='#fff')=>svg(120,120,`<circle cx="60" cy="60" r="57" fill="${bg}"/><circle cx="60" cy="60" r="49" fill="none" stroke="${fg}" stroke-opacity=".45" stroke-width="2.500"/><text x="60" y="61" fill="${fg}" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="${text.length>3?28:text.length>2?35:46}" text-anchor="middle" dominant-baseline="central">${text}</text>`);
+ const letters='Letter badge',armed='Armed political movement',movement='Political movement';
+ for(const [name,page,country,year,idea,organizationType,historical,continent102,span106,icon108,description,v,art] of [
+  // present armed organizations
+  ['Boko Haram','Boko Haram','Nigeria and the Lake Chad region','2002','Salafi Jihadism',armed,false,'Africa',[2002,2026],letters,'Mohammed Yusuf founded Boko Haram in Maiduguri in 2002. It rejects secular government and Western-style education and wants a state under its strict reading of Islamic law. Its attacks and abductions have displaced millions, and in 2014 it kidnapped 276 schoolgirls from Chibok. A large faction left to form the Islamic State’s West Africa Province.',[-6,-10,10,-5,-1,-5,5,10,10,7,8,10,0,-9,3,10],badge('BH','#1f2024')],
+  ['Popular Front for the Liberation of Palestine','Popular Front for the Liberation of Palestine','Palestine','1967','Marxism-Leninism',armed,false,'Asia',[1967,2026],'Simplified front emblem','George Habash founded the PFLP after the 1967 war. It combines Marxism-Leninism with Palestinian nationalism and seeks a single secular state. The group became known for airline hijackings around 1970. The United States and the European Union list it as a terrorist organization.',[-4,-4,-5,-5,-9,-7,5,3,4,2,3,-6,0,1,-8,9],svg(120,120,'<circle cx="60" cy="60" r="57" fill="#fff" stroke="#c8202f" stroke-width="5"/><path d="M84 35a36 36 0 1 0 8 38" fill="none" stroke="#c8202f" stroke-width="11"/><path d="M40 60h34M61 43l19 17-19 17" fill="none" stroke="#1f2024" stroke-width="10" stroke-linejoin="miter"/>')],
+  ['New People’s Army','New People\'s Army','Philippines','1969','Maoism',armed,false,'Asia',[1969,2026],letters,'The New People’s Army is the armed wing of the Communist Party of the Philippines. José Maria Sison and Bernabe Buscayno formed it in 1969 to wage a rural guerrilla war for land reform and socialist revolution. Its strength has fallen sharply since the 1980s.',[-7,-6,-3,2,-9,-9,6,7,8,5,2,-7,-2,0,-8,9],badge('NPA','#b8141f','#ffd84a')],
+  ['Kata’ib Hezbollah','Kata\'ib Hezbollah','Iraq','2003','Shia Islamism',armed,false,'Asia',[2003,2026],letters,'Kata’ib Hezbollah is an Iraqi Shia militia founded by Abu Mahdi al-Muhandis with support from Iran’s Quds Force. It fought American troops and later the Islamic State, and it is part of Iraq’s Popular Mobilization Forces. It follows the doctrine of clerical rule used in Iran. The United States lists it as a terrorist organization.',[-4,-8,8,-6,-2,-2,6,8,8,7,5,9,2,0,-2,10],badge('KH','#1c6b3f','#ffe27a')],
+  ['March 23 Movement (M23)','March 23 Movement','Democratic Republic of the Congo','2012','Federalism',armed,false,'Africa',[2012,2026],letters,'M23 takes its name from a peace agreement of 23 March 2009 that its founders said the Congolese government had broken. The Tutsi-led group says it protects Congolese Tutsi and belongs to an alliance that calls for a federal state. United Nations experts report that Rwanda supports it. It captured Goma and Bukavu in early 2025.',[1,-6,2,-5,3,2,-7,6,7,4,3,2,4,0,4,9],badge('M23','#22529a')],
+  // historical armed organizations
+  ['Black Hand (Serbia)','Black Hand (Serbia)','Serbia','1911–1917','Right-Wing Nationalism',armed,true,'Europe',[1911,1917],letters,'Army officers formed this secret society, officially called Unification or Death, in 1911. Led by Dragutin Dimitrijević, known as Apis, it wanted to unite all Serbs in one state. It armed the young Bosnians who assassinated Archduke Franz Ferdinand in 1914. Serbia’s government broke it up in 1917.',[-2,-7,5,-8,2,0,7,7,8,5,7,3,1,2,1,10],badge('ЦР','#26262b')],
+  ['Haganah','Haganah','Mandatory Palestine','1920–1948','Labor Zionism',armed,true,'Asia',[1920,1948],'Simplified sword and olive branch','The Haganah was the main Jewish defense force in British-ruled Palestine and answered to the Labor Zionist leadership. It guarded settlements, brought in immigrants in defiance of British limits and fought in the 1947–1948 war. It became the core of the Israel Defense Forces in 1948.',[-3,-1,-4,-3,-6,-5,4,-3,3,2,3,-4,3,5,-7,7],svg(120,120,'<circle cx="60" cy="60" r="57" fill="#f4f7fb" stroke="#234a92" stroke-width="5"/><path d="M60 18l6 12v44H54V30z" fill="#234a92"/><path d="M42 74h36v7H42zM56 81h8v18h-8z" fill="#234a92"/><path d="M34 88C50 78 72 62 88 36" fill="none" stroke="#5f8f3c" stroke-width="4"/><g fill="#5f8f3c"><ellipse cx="46" cy="70" rx="9" ry="4" transform="rotate(-70 46 70)"/><ellipse cx="60" cy="59" rx="9" ry="4" transform="rotate(-75 60 59)"/><ellipse cx="78" cy="62" rx="9" ry="4" transform="rotate(5 78 62)"/><ellipse cx="86" cy="48" rx="9" ry="4" transform="rotate(5 86 48)"/></g>')],
+  ['Ustaše','Ustaše','Croatia','1929–1945','Clerical Fascism',armed,true,'Europe',[1929,1945],letters,'Ante Pavelić founded the Ustaše in exile to fight for an independent Croatia. The fascist movement helped assassinate King Alexander I of Yugoslavia in 1934. Germany and Italy put it in charge of the Independent State of Croatia in 1941, where it murdered hundreds of thousands of Serbs, Jews and Roma.',[-7,-10,9,-8,1,-6,9,10,10,9,10,8,2,-1,1,10],badge('U','#1d2f63')],
+  ['Sturmabteilung (SA)','Sturmabteilung','Germany','1921–1945','National Socialism',armed,true,'Europe',[1921,1945],letters,'The SA, or Brownshirts, was the Nazi Party’s street army. It guarded rallies and beat up political opponents and Jews, which helped Hitler take power in 1933. Its leader Ernst Röhm wanted a “second revolution.” Hitler had him and other SA leaders killed in 1934, and the SS took over most of its role.',[-8,-10,6,-8,-3,-6,8,10,10,9,10,-1,2,3,-4,10],badge('SA','#7a5230')],
+  ['Mau Mau','Mau Mau rebellion','Kenya','1952–1960','Anti-Colonial Nationalism',armed,true,'Africa',[1952,1960],'Simplified shield and spears','The Mau Mau, or Kenya Land and Freedom Army, fought British rule and the loss of Kikuyu land to white settlers. Dedan Kimathi was among its leaders. Britain answered with mass detention and torture, for which it expressed regret and paid compensation in 2013. Kenya became independent in 1963.',[-4,1,4,3,-3,-2,-4,1,6,0,5,1,-3,-1,-5,8],svg(120,120,'<circle cx="60" cy="60" r="57" fill="#23623a"/><g stroke="#f1e6cf" stroke-width="5" stroke-linecap="round"><path d="M34 98L86 22M86 98L34 22"/></g><path d="M88 14l5 15-11-7zM32 14l-5 15 11-7z" fill="#f1e6cf"/><path d="M60 24q24 18 24 36T60 96Q36 78 36 60t24-36z" fill="#a4202c" stroke="#111" stroke-width="3"/><path d="M60 40q9 9 9 20t-9 20q-9-9-9-20t9-20z" fill="#f1e6cf"/>')],
+  // present movements
+  ['Me Too','MeToo movement','United States and international','2006','Liberal Feminism',movement,false,'North America',[2006,2026],'Movement hashtag','Tarana Burke began using “Me Too” in 2006 to support survivors of sexual abuse. The phrase spread worldwide in October 2017 after reports about film producer Harvey Weinstein. The movement pushed employers, courts and lawmakers to change how they handle sexual harassment and assault.',[0,2,-7,0,-1,-3,1,-4,3,-2,-3,-3,0,1,-4,-3],svg(120,120,'<rect x="3" y="3" width="114" height="114" rx="26" fill="#7a2a8c"/><text x="60" y="61" fill="#fff" font-family="Arial,Helvetica,sans-serif" font-weight="700" font-size="25" text-anchor="middle" dominant-baseline="central">#MeToo</text>')],
+  ['Fridays for Future','Fridays for Future','International','2018','Climate Justice',movement,false,'Europe',[2018,2026],'Simplified globe','Greta Thunberg started a school strike outside Sweden’s parliament in August 2018. Students around the world copied it, and organizers counted several million participants in the strikes of September 2019. The movement calls for governments to follow climate science and keep warming below 1.5°C.',[-1,1,-5,-3,-4,-7,2,-4,-3,-3,-5,-3,-10,-2,-6,-5],svg(120,120,'<circle cx="60" cy="60" r="57" fill="#1da64a"/><circle cx="60" cy="60" r="34" fill="none" stroke="#fff" stroke-width="5"/><path d="M26 60h68M60 26q-22 34 0 68M60 26q22 34 0 68M31 43h58M31 77h58" fill="none" stroke="#fff" stroke-width="3.500"/>')],
+  ['Yellow Vests','Yellow vests protests','France','2018','Populism',movement,false,'Europe',[2018,2026],'Yellow safety vest','The Yellow Vests began in November 2018 as a protest against a fuel tax that hit rural and suburban drivers. They grew into weekly protests about living costs, inequality and Emmanuel Macron’s government. Many demanded citizen-initiated referendums. The government dropped the tax and raised some low incomes.',[-4,2,0,3,-3,-3,-5,-8,2,-4,2,0,1,-1,-7,-2],svg(120,120,'<circle cx="60" cy="60" r="57" fill="#27364a"/><path d="M38 26l10-5q12 17 24 0l10 5 6 34v38H32V60z" fill="#f4e12a"/><path d="M60 38v60M32 68h56M32 82h56" stroke="#27364a" stroke-width="3"/><path d="M32 72h56v6H32z" fill="#dfe6ee"/>')],
+  ['Landless Workers’ Movement (MST)','Landless Workers\' Movement','Brazil','1984','Agrarian Socialism',movement,false,'South America',[1984,2026],letters,'The MST organizes rural families to occupy unused farmland and press the Brazilian state to redistribute it. The constitution allows land that serves no social function to be expropriated. The movement runs settlements, cooperatives and schools. Critics accuse it of invading private property.',[-7,2,-5,0,-9,-8,-4,-6,-4,-3,-4,1,-7,-3,-9,-4],badge('MST','#c4202b')],
+  ['Effective Accelerationism (e/acc)','Effective accelerationism','United States','2022','Techno-Libertarianism',movement,false,'North America',[2022,2026],letters,'This online movement took shape in 2022 around pseudonymous writers in the technology industry, including physicist Guillaume Verdon. It argues that faster progress in artificial intelligence and energy will solve human problems, and it opposes most regulation of them. Critics say it ignores serious risks.',[7,6,-3,-1,7,9,-5,-1,-1,-3,-2,-5,8,10,5,2],badge('e/acc','#111827','#8ce8ff')]
+ ]){
+  if(partyProfilesV8.some(p=>p.name===name))throw Error('1.3 organization exists: '+name);
+  const position=lookup94.get(idea).position,e={name,wiki:page,country,year,editorialIdeology:idea,position,editorialPosition:position,description,v:v.slice(),continent102,span106,historical,group:'party',organizationType,organization:true,custom997:true,icon108,own12:true,insignia1085:{artist:'Simplified drawing made for this site',license:'',url:wiki(page)}};
+  partyProfilesV8.push(e);partyLogos845[page]=art;final13.push([e,v])
+ }
+ // Three senators known here only through one voting-record number make room for three writers.
+ for(const [old,name,page,role,year,country,continent102,position,idea,basis,biography,v] of [
+  ['George S. Lemieux','Fyodor Dostoevsky','Fyodor Dostoevsky','Russian novelist and journalist','1821–1881','Russia','Europe','Right Wing','Traditional Conservatism','His later journalism and novels defend Orthodox faith, monarchy and national tradition.','Fyodor Dostoevsky wrote Crime and Punishment, Demons and The Brothers Karamazov. Arrested in 1849 for joining a radical reading circle, he faced a mock execution and four years in a Siberian prison camp. He later attacked nihilism and socialism, supported the tsar and saw Orthodox Christianity as Russia’s mission. His books also show deep sympathy for the poor and for convicts.',[-3,-4,7,-4,2,-2,3,6,-5,1,6,10,-2,-5,-4,4]],
+  ['Edward E. Kaufman','Sun Tzu','Sun Tzu','Chinese general and military theorist','c. 6th–5th century BCE','China','Asia','Center','Pragmatism','The Art of War judges policy by cost and results rather than by doctrine.','Sun Tzu is the traditional author of The Art of War, a short treatise on strategy from ancient China. It treats war as a grave matter of state, prefers winning without battle and warns that long campaigns ruin a country. Historians disagree about when he lived and whether one person wrote the book. His views on most modern issues are unknown, so many of his scores sit near the middle.',[0,-5,1,-3,1,0,5,7,6,5,0,-2,0,2,0,4]],
+  ['Luther Johnson Strange III','Friedrich Nietzsche','Friedrich Nietzsche','German philosopher','1844–1900','Germany','Europe','Right Wing','Aristocracy','He called for a culture led by exceptional individuals and rejected equality as an ideal.','Friedrich Nietzsche wrote Thus Spoke Zarathustra and Beyond Good and Evil. He attacked Christian morality, democracy and socialism as leveling forces and praised rare, creative individuals. He also despised German nationalism, antisemitism and the modern state. His sister edited his unpublished notes in ways that later helped the Nazis claim him. Readers on both the left and the right have drawn on his work.',[1,2,-3,2,4,3,-3,7,-2,-4,-6,-10,1,5,9,4]]
+ ]){
+  if(historicalFigures.some(f=>f.name===name))throw Error('1.3 figure exists: '+name);
+  const i=historicalFigures.findIndex(f=>f.name===old);if(i<0)throw Error('1.3 figure to replace: '+old);
+  const e={name,wiki:page,group:'historical',role,year,country,continent102,position,relatedIdeology:idea,comparisonIdeology:idea,comparisonBasis:basis,comparisonMethod:'editorial',profileQuality:'editorial-estimate',catalogBiography:biography,v:v.slice()};
+  historicalFigures.splice(i,1,e);figureBiographyV76[name]=biography;final13.push([e,v,name==='Sun Tzu'?[1,3,6,7,8,9,15]:null]);
+  for(const list of [newF10]){const j=list.findIndex(f=>f.name===old);if(j>=0)list.splice(j,1)}
+ }
+}
 // 11.7 · Narendra Modi and V. D. Savarkar replace Archimedes and Hippocrates. The catalog stays at 1,000 figures.
 for(const [old,src,credit109,f] of [
  ['Archimedes','data:image/webp;base64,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',['Portrait · Prime Minister’s Office, India · GODL-India','https://commons.wikimedia.org/wiki/File:Shri_Narendra_Modi,_Prime_Minister_of_India_(3x4_cropped).jpg'],{name:'Narendra Modi',wiki:'Narendra Modi',role:'Prime minister of India',position:'Right Wing',year:'Born 1950',comparisonBasis:'He is the leading figure of the Bharatiya Janata Party and a longtime member of the RSS.',
@@ -5399,7 +5582,7 @@ Object.assign(mapData10,snapshots104);
 // 10.5 • Identify a polity using the layer AND the catalog period.
 // A missing historical match deliberately has no present-day fallback.
 const modernAlias105={'N. Cyprus':'Northern Cyprus','United States of America':'United States','Dem. Rep. Congo':'Democratic Republic of the Congo','Dominican Rep.':'Dominican Republic',"Côte d'Ivoire":'Côte d’Ivoire','Central African Rep.':'Central African Republic',Congo:'Republic of the Congo','Eq. Guinea':'Equatorial Guinea','eSwatini':'Eswatini',Turkey:'Türkiye','Solomon Is.':'Solomon Islands','Bosnia and Herz.':'Bosnia and Herzegovina','Trinidad and Tobago':'Trinidad & Tobago','S. Sudan':'South Sudan'};
-const historicAlias105={Genoa:'Republic of Genoa',
+const historicAlias105={"Kievan Rus'":'Kievan Rus’','House of Jagiellon':'Kingdom of Poland',Genoa:'Republic of Genoa',
  "People's Republic of China":"Mao's China",'Republic of India':"Nehru's India",'United Arab Republic':"Nasser's Egypt",'Republic of Poland':"Polish People's Republic","Hungarian People's Republic":'People’s Republic of Hungary','Communist Cuba':"Castro's Cuba",'Federal Republic of Germany':"Adenauer's West Germany","People's Socialist Republic of Albania":"Hoxha's Albania",'Democratic Republic of Vietnam':'North Vietnam','Republic of Vietnam':'South Vietnam','Iraqi Republic':"Ba'athist Iraq",'Syrian Arab Republic':"Assad's Syria","Great Socialist People's Libyan Arab Jamahiriya":"Gaddafi's Libya",'Republic of Indonesia':"Suharto's Indonesia",'Russian Federation':"Yeltsin's Russia",'Holy Roman Empire Minor States':'Holy Roman Empire','Lodi Dynasty':'Delhi Sultanate',Majapahit:'Majapahit Empire','Belgian Congo':'Congo Free State',
  'Eastern Roman Empire':'Byzantine Empire','Han Dynasty':'Han China','Han Empire':'Han China','Icelandic Commonwealth':'Medieval Iceland','Northern Song':'Song China','Southern Song':'Song China','Song Empire':'Song China','Ming Dynasty':'Ming China','Ming Empire':'Ming China','Qing Dynasty':'Qing China','Manchu Empire':'Qing China','Aztec Triple Alliance':'Aztec Empire','Papal States':'Papal State','Kingdom of France':'Kingdom of France (Ancien Régime)','French Consulate':'First French Republic','England':'Kingdom of England','Venice':'Republic of Venice','Netherlands Indies':'Dutch East Indies','Prussia':'Kingdom of Prussia','Saxony':'Kingdom of Saxony','Sardinia':'Kingdom of Sardinia','Mali':'Mali Empire','Dahomey':'Kingdom of Dahomey','Korea':['Joseon','Goryeo'],'Japan':['Japan in the High-Growth Era','Empire of Japan','Tokugawa Shogunate'],'France':['First French Republic','Kingdom of France (Ancien Régime)'],'Austria-Hungary':'Austro-Hungarian Empire','Austria Hungary':'Austro-Hungarian Empire','German E. Africa (Tanganyika)':'German East Africa','Austria':['Corporatist Austria','First Austrian Republic','Austrian Empire'],'Republic of Austria':['Corporatist Austria','First Austrian Republic'],'Union of Soviet Socialist Republics':'Soviet Union',USSR:'Soviet Union','Estado Novo':'Estado Novo Portugal','Republic of Turkey':"Atatürk's Türkiye",Turkey:"Atatürk's Türkiye",'Republic of China':['Beiyang China',"Chiang Kai-shek's China"],'China':["Mao's China","Chiang Kai-shek's China",'Beiyang China','Republic of China','Qing China','Ming China','Yuan Dynasty','Han China'],'Kingdom of Italy':'Fascist Italy','Italy':['Fascist Italy','Kingdom of Italy'],'Portugal':'Estado Novo Portugal','United Kingdom':["Attlee's United Kingdom",'British Empire (Victorian era)'],'United Kingdom of Great Britain and Ireland':'British Empire (Victorian era)','Spain':["Francoist Spain",'Second Spanish Republic'],'Czechoslovakia':'Czechoslovak Socialist Republic','Germany':['German Empire','Weimar Republic','Nazi Germany'],'Hungary':['People’s Republic of Hungary','Kingdom of Hungary'],'Romania':['Socialist Republic of Romania','Kingdom of Romania'],'Poland':["Polish People's Republic",'Second Polish Republic','Kingdom of Poland'],'Yugoslavia':["Tito's Yugoslavia",'Socialist Federal Republic of Yugoslavia','Kingdom of Yugoslavia'],'Bulgaria':'People’s Republic of Bulgaria','East Germany':'German Democratic Republic','West Germany':"Adenauer's West Germany",India:["Nehru's India",'British Raj'],Egypt:"Nasser's Egypt",Ethiopia:"Haile Selassie's Ethiopia",Albania:"Hoxha's Albania",Ghana:'First Republic of Ghana',Laos:'Kingdom of Laos',Cuba:"Castro's Cuba",Russia:["Yeltsin's Russia",'Russian Empire'],Syria:"Assad's Syria",Iraq:"Ba'athist Iraq",Libya:"Gaddafi's Libya",Indonesia:"Suharto's Indonesia",Serbia:'Kingdom of Serbia','Danzig':'Free City of Danzig'
 };
@@ -5427,13 +5610,22 @@ function profileAt105(key,n){
  if(y===1700&&n==='Prussia')return null;
  for(const choice of [].concat(candidates||[],n)){
   const p=placeProfiles.find(t=>t.type==='historical'&&fold10(t.name)===fold10(choice));
-  if(!p)continue;
+  if(!p||p.name==='Kingdom of France (Ancien Régime)'&&y<1500)continue;
   const dates=span999(p);
   if(dates&&dates[0]<=y&&y<=dates[1]&&!(p.name==="Haile Selassie's Ethiopia"&&y>=1936&&y<=1941))return p
  }
  return null
 }
 
+// Degrees are stored as hundredths. Longitudes are tried one turn either way for shapes that cross the date line.
+function inside13(q,east,north){
+ return [0,36000,-36000].some(turn=>{
+  const x=east+turn;let inside=false;
+  for(let i=0,j=q.length-2;i<q.length;j=i,i+=2)if((q[i+1]>north)!==(q[j+1]>north)&&x<(q[j]-q[i])*(north-q[i+1])/(q[j+1]-q[i+1])+q[i])inside=!inside;
+  return inside
+ })
+}
+function extent13(q){let sum=0;for(let i=0,j=q.length-2;i<q.length;j=i,i+=2)sum+=(q[j]-q[i])*(Math.sin(q[i+1]*Math.PI/18000)+Math.sin(q[j+1]*Math.PI/18000));return Math.abs(sum)}
 function globe10(root,restore){
  const special=['1942','1936','1914','1848','1800','1715','1495','1200','1000','500','300','bc1','bc200'];
  const index=k=>k==='current'?Infinity:k==='bc1'?0:Number(k.replace('bc','-'));
@@ -5458,7 +5650,7 @@ function globe10(root,restore){
  function prepare(r){
   const [name,group,outer,holes,point,area]=r;
   let hash=0;for(const ch of group||name||'')hash=hash*31+ch.charCodeAt(0)|0;
-  return {name,group,rings:[unit(outer),...(holes||[]).map(unit)],point,area:area??outer.length,outer,color:name?colors[Math.abs(hash)%colors.length]:'#41556a'}
+  return {name,group,rings:[unit(outer),...(holes||[]).map(unit)],point,area:area??outer.length,outer,holes:holes||[],size:extent13(outer),color:name?colors[Math.abs(hash)%colors.length]:'#41556a'}
  }
  const land=base104.map(prepare);
  const grid=[];
@@ -5525,8 +5717,12 @@ function globe10(root,restore){
  }
  function hit(e){
   const r=canvas.getBoundingClientRect(),x=((e.clientX-r.left)/r.width-.5)*canvas.width,y=((e.clientY-r.top)/r.height-.5)*canvas.height;
-  for(let i=paths.length-1;i>=0;i--){let [p,f]=paths[i];if(g.isPointInPath(p,x,y,'evenodd'))return f}
-  return null
+  for(let i=paths.length-1;i>=0;i--){const [p,f]=paths[i];if(f.pin&&g.isPointInPath(p,x,y))return f}
+  const R=468*zoom,far=Math.hypot(x,y)/R;if(far>1)return null;
+  const a=lat*rad,z=Math.sqrt(1-far*far),X=x/R,Y=-y/R;
+  const north=Math.asin(z*Math.sin(a)+Y*Math.cos(a))/rad*100,east=(lon+Math.atan2(X,z*Math.cos(a)-Y*Math.sin(a))/rad)*100;
+  let best=null;for(const f of rows)if((!best||f.size<best.size)&&inside13(f.outer,east,north)&&!f.holes.some(q=>inside13(q,east,north)))best=f;
+  return best
  }
  function show(f,focus=false){
   selected=f?.name?f:null;chooser.value=selected?.name||'';read.replaceChildren();
@@ -5557,7 +5753,7 @@ function globe10(root,restore){
   for(const [k,b] of buttons)b.setAttribute('aria-pressed',String(k===year));
   now.setAttribute('aria-pressed',String(year==='current'));
   title.textContent=label(year);title.title=year==='bc1'?'Astronomical year 0 corresponds to 1 BC.':label(year);
-  rows=mapData10[year].map(prepare);
+  rows=mapData10[year].map(prepare).sort((a,b)=>b.size-a.size);
   byName=new Map();for(const f of rows)if(f.name&&(!byName.has(f.name)||byName.get(f.name).area<f.area))byName.set(f.name,f);
   const markers=pins105[year]||[];
   for(const [name,x,y] of markers)if(!byName.has(name))byName.set(name,{name,point:[x,y],pin:true,area:1});
@@ -5657,24 +5853,6 @@ function stats10(s){
  for(const [a,b,...values] of defs){const n=50+5*values.reduce((x,y)=>x+y,0)/values.length,bar=E10('div','r85-line'),rail=E10('div','rail999'),f=E10('b');bar.append(E10('span','',a),E10('strong','',b+' · '+n.toFixed(1)+'%'));f.style.width=n+'%';f.style.background='var(--ink999)';rail.append(f);root.append(bar,rail)}
  root.append(P10('Economic intervention uses regulation, ownership and welfare. Tradition uses society and religion. Centralization uses its own axis. Radical intensity averages absolute deviations. Structural change combines economic and government intensity with innovation. Collectivism uses ownership and welfare. The idealism proxy measures response strength alone and cannot infer motives.'))
 }
-function simulation10(s){
- const root=$('gov998'),tools=E10('div','xbar'),out=E10('div'),base=cabinet998(s);
- root.replaceChildren(E10('h2','','Government simulator'),P10('Start with your profile and adjust the institutions. The budget distributes 100 illustrative spending units. Changes stay in this simulation.'),tools,out);
- const config=[['Constitution','Civil liberties charter','Balanced constitutional review','Executive emergency powers','authority'],['Legislature','Regional assembly','Two elected chambers','National assembly','centralization'],['Executive','Council executive','Cabinet executive','Strong presidency','authority'],['Elections','Referendums','Representative elections','Indirect selection','democracy'],['Trade','Protective tariffs','Selective tariffs','Global markets','economy'],['Economy','Public enterprises','Mixed ownership','Private enterprise','ownership'],['Diplomacy','National interests abroad','Selective involvement','Non-intervention','world'],['Civil rights','Strict warrants','Judicial oversight','Expanded surveillance','privacy'],['Education','Local curricula','National standards with local options','Uniform national curriculum','centralization']];
- const selects=config.map(([label,a,b,c,k])=>{const l=E10('label','',label),pick=menu996(label,[a,b,c]);l.append(pick);tools.append(l);pick.onchange=draw;return pick});
- const inputs=['Social protection','Education','Defense'].map(n=>{const l=E10('label','',n),x=E10('input');x.type='range';x.min=0;x.max=80;l.append(x);tools.append(l);x.oninput=draw;return x});
- function reset(){selects.forEach((x,i)=>{const n=(config[i][4]==='authority'?-1:1)*s[config[i][4]];x.selectedIndex=n<-2?0:n>2?2:1});inputs.forEach((x,i)=>x.value=[30-s.welfare*1.8,22,15+s.military][i]);draw()}
- function draw(){
-  inputs.forEach((x,i)=>x.max=100-inputs.reduce((n,y,j)=>n+(i===j?0:+y.value),0));
-  const a=inputs.map(x=>+x.value);a.push(100-a.reduce((x,y)=>x+y));
-  const budget=E10('div','strip998');out.replaceChildren(H10('Public spending'),budget);
-  const colors=['#53bfa7','#849af3','#dc8291','#dfa65d'];
-  a.forEach((v,i)=>{const strip=E10('i');strip.style.cssText='background:'+colors[i]+';flex:'+v;budget.append(strip)});
-  out.append(P10(a.map((v,i)=>['Social protection','Education','Defense','Other services'][i]+' '+v+'%').join(' · ')),H10('How decisions work'));
-  out.append(P10(selects[2].value+' · '+selects[1].value+' · '+selects[3].value),P10(selects[0].selectedIndex===0&&selects[7].selectedIndex===2?'Broad surveillance powers would face review under the liberties charter.':selects[3].selectedIndex===0?'Voters can decide measures directly alongside the legislature.':'The legislature considers proposals under the selected constitution.'),P10(selects[4].value+' supports a system of '+selects[5].value.toLowerCase()+'. The selected foreign-policy approach is '+selects[6].value.toLowerCase()+'.'),P10('Schools · '+selects[8].value+'. '+(selects[8].selectedIndex===2&&selects[1].selectedIndex===0?'Regional assemblies would have to implement national standards.':a[1]+' of 100 spending units go to education.')),P10('Original priorities · '+base[5][1]))
- }
- reset();root.append(B10('Reset to my answers',reset))
-}
 function track10(root,s){
  const a=E10('div','path10'),svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('viewBox','0 0 300 300');svg.setAttribute('aria-label','Saved results from oldest to newest, followed by the current result');
  const pts=[...saved998.slice().reverse().map(t=>t.s),s].map(t=>[150+12*econ107(t),150-12*(-t.authority)]);
@@ -5759,6 +5937,168 @@ function passport10(s,ideos,figs,places,parties){
  const portrait=pairs[0][1];if(portrait?.credit109)bar.append(link10('Portrait source',portrait.credit109[1]));
 }
 
+// 1.3 · Accuracy review. Names, spectrum positions and ideology links are corrected before profiles inherit missing axes.
+{
+ const need=(map,key,what)=>{const e=map(key);if(!e)throw Error('1.3 '+what+': '+key);return e};
+ const idea=n=>need(x=>lookup94.get(x),n,'ideology');
+ Object.assign(idea('Social Market Economy'),{position:'Center'});
+ // figure | ideology | position (blank keeps the current one)
+ for(const row of `Vladimir Putin|Putinist Nationalism|Far Right
+Volodymyr Zelenskyy|Liberal Nationalism|Center
+Gerald Ford|Pragmatic Conservatism|Right Wing
+Alexander Hamilton|Republicanism|
+Ludwig von Mises|Classical Liberalism|Libertarian
+Friedrich Hayek|Classical Liberalism|Libertarian
+Milton Friedman||Libertarian
+Margaret Thatcher|Thatcherism|Right Wing
+Ronald Reagan|Reaganism|Right Wing
+John Locke||Libertarian
+Frédéric Bastiat||Libertarian
+Baruch Spinoza|Enlightenment|
+Alexander Kerensky||Left Wing
+Indira Gandhi||Left Wing
+Huey Long||Left Wing
+António Costa||Left Wing
+Helmut Schmidt||Left Wing
+Jean-Paul Sartre||Radical Left
+Jomo Kenyatta|Conservative Nationalism|
+Robert Michels||Third Position
+Slobodan Milošević|Patriotic Socialism|
+Chiang Kai-shek|Authoritarian Conservatism|
+Syngman Rhee|Authoritarian Conservatism|
+Philip II of Spain|Absolute Monarchism|Right Wing
+Ibrahim Traoré|African Nationalism|Left Wing
+Klaus Schwab|Liberal Internationalism|Center
+Arlen Specter||Center
+James Merrill Jeffords||Center
+Robert Carlyle Byrd||Center
+Sigmund Freud||Center
+Józef Piłsudski|Authoritarian Centrism|
+William Morris|Revolutionary Socialism|Radical Left
+Auberon Herbert|Voluntaryism|
+Henry David Thoreau|Philosophical Anarchism|Anarchist
+David D. Friedman|Anarcho-Capitalism|
+William Godwin|Philosophical Anarchism|
+Ursula K. Le Guin|Anarchism|
+Kwame Nkrumah|Nkrumaism|Left Wing
+Eduard Bernstein|Marxist Revisionism|
+Antonio Gramsci|Gramscianism|
+Barry Goldwater|Libertarian Conservatism|
+Rand Paul|Libertarian Conservatism|
+Mike Lee|Libertarian Conservatism|
+Voltairine de Cleyre|Synthesis Anarchism|
+Slavoj Žižek|Western Marxism|
+Eric Hobsbawm|Western Marxism|
+Walter Benjamin|Western Marxism|
+Perry Anderson|Western Marxism|
+Raymond Williams|Western Marxism|
+Ralph Miliband|Marxism|
+José Carlos Mariátegui|Marxism|
+E. P. Thompson|Marxist Humanism|
+Erik Olin Wright|Analytical Marxism|
+Michael Hardt|Autonomist Marxism|
+C. L. R. James|Autonomist Marxism|
+Nicos Poulantzas|Structural Marxism|
+Étienne Balibar|Structural Marxism|
+Nancy Fraser|Socialist Feminism|
+Bell Hooks|Socialist Feminism|
+Claudia Jones|Marxist Feminism|
+Ernesto Laclau|Post-Marxism|
+Félix Guattari|Post-Marxism|
+Stuart Hall|Post-Marxism|
+Chantal Mouffe|Radical Democracy|
+Jacques Rancière|Radical Democracy|
+Iris Marion Young|Radical Democracy|
+Betty Friedan|Liberal Feminism|
+Gloria Steinem|Liberal Feminism|
+Alice Paul|Liberal Feminism|
+Carrie Chapman Catt|Liberal Feminism|
+Elizabeth Cady Stanton|Liberal Feminism|
+Lucy Stone|Liberal Feminism|
+Millicent Fawcett|Liberal Feminism|
+Emily Davison|Liberal Feminism|
+Nellie McClung|Liberal Feminism|
+Huda Sha'arawi|Liberal Feminism|
+Greta Thunberg|Climate Justice|
+Rachel Carson|Green Politics|
+Jane Goodall|Green Politics|
+Eduardo Mondlane|African Socialism|
+Sojourner Truth|Abolitionism|
+Sutan Sjahrir|Democratic Socialism|
+Ronald Dworkin|Liberal Egalitarianism|
+Haya de la Torre|Left-Wing Nationalism|
+Henry Kissinger|Pragmatic Conservatism|
+Aristotle|Classical Republicanism|`.split('\n')){
+  const [name,label,position]=row.split('|'),e=need(n=>historicalFigures.find(f=>f.name===n),name,'figure');
+  if(label){idea(label);Object.assign(e,{comparisonIdeology:label,relatedIdeology:label,comparisonMethod:'editorial',comparisonBasis:'Closest tradition in the catalog, chosen from the person’s public record or writings.'})}
+  if(position)e.position=position
+ }
+ // place | ideology
+ for(const row of `Russia|Putinist Nationalism
+Khmer Rouge Cambodia|Pol Pot Socialism
+First Republic of Ghana|Nkrumaism
+Gaddafi's Libya|Gaddafism
+Sankara's Burkina Faso|Sankarism
+Vietnam|Vietnamese Socialism
+Tanzania|Ujamaa
+Yeltsin's Russia|Neoliberalism
+Reagan's United States|Reaganism`.split('\n')){
+  const [name,label]=row.split('|'),e=need(n=>placeProfiles.find(p=>p.name===n),name,'place'),position=idea(label).position;
+  v786PlaceIdeologies[name]=label;if(e.ideology102)e.ideology102=label;e.position=position;v786PlacePositions[name]=position
+ }
+ placeProfiles.find(p=>p.name==='Brunei').flagCode='BN';
+ // Thirty-three countries had one democracy number and no profile, so the map left them blank.
+ for(const row of `Barbados|Social Democracy|Barbados Labour Party|2 4 1 5 2 0 2 -7 1 -1 -1 3 -3 2 -5 -6|Barbados became independent in 1966 and replaced the British monarch with its own president in 2021. It is a stable parliamentary democracy with public health care and free schooling. Prime Minister Mia Mottley campaigns for climate finance reform.
+Benin|Authoritarian Developmentalism|Talon era government|4 -3 4 4 3 3 4 3 4 4 0 3 1 3 3 1|Benin was praised as a West African democracy after its 1990 transition. Under Patrice Talon, president from 2016, new rules shut most opposition parties out of parliament. His government invested in roads, ports and cotton while jailing some rivals.
+Burundi|Authoritarian Conservatism|CNDD-FDD|-3 -8 7 1 0 -3 7 7 8 6 3 6 2 -1 3 6|The former rebel group CNDD-FDD has ruled Burundi since the civil war ended in 2005. Its security forces and youth wing have been accused of killing and torturing opponents. Most people live from small farms in one of the world’s poorest countries.
+Central African Republic|Authoritarian Centrism|Touadéra administration|1 -6 5 1 2 0 4 6 7 4 4 4 3 -2 6 5|The Central African Republic has seen coups and civil war since the 2013 rebellion. President Faustin-Archange Touadéra has relied on Russian mercenaries and Rwandan troops. A 2023 referendum removed the limit on presidential terms.
+Côte d’Ivoire|Liberal Conservatism|Rally of Houphouëtists for Democracy and Peace|5 -2 4 2 4 4 4 2 4 4 2 3 4 3 2 2|Côte d’Ivoire is the world’s largest cocoa producer. Alassane Ouattara, a former IMF official, took office after a short civil war in 2011. His market-friendly government has overseen strong growth, while opponents object to his third and fourth terms.
+Equatorial Guinea|Authoritarian Capitalism|Obiang administration|2 -9 5 4 0 1 9 9 8 8 3 3 7 1 7 4|Teodoro Obiang has ruled Equatorial Guinea since a 1979 coup, longer than any other sitting president. Oil made the country rich on paper, but much of the money went to the ruling family. Opposition and independent media are barely tolerated.
+Eritrea|Authoritarian Socialism|People’s Front for Democracy and Justice|-8 -10 3 -3 -8 -8 10 10 9 8 3 -1 1 -3 -2 9|Eritrea has held no national election since independence from Ethiopia in 1993. Isaias Afwerki’s party is the only legal one. National service can last for decades, private business is tightly restricted, and only a few religious groups are recognized.
+Guyana|Social Developmentalism|People’s Progressive Party/Civic|4 3 1 4 1 2 3 -4 2 0 -1 1 6 3 -3 -3|Guyana is a parliamentary democracy whose politics often divide along Indian and African ethnic lines. Offshore oil production began in 2019 and gave it one of the world’s fastest-growing economies. The government spends oil income on roads, housing and cash grants.
+Haiti|Centrism|Interim government|3 -1 4 5 4 3 1 3 6 1 2 4 3 -3 6 -4|Haiti won independence through a slave revolution in 1804. It has had no elected president since Jovenel Moïse was assassinated in 2021. Armed gangs control most of the capital, and public services are very weak.
+Honduras|Conservatism|National Party|3 -1 4 4 4 3 4 -1 6 4 1 4 3 1 2 1|Honduras has struggled with gang violence, corruption and poverty. Xiomara Castro led a left-wing government from 2022 and used emergency powers against gangs. The conservative National Party won the 2025 presidential election, and Nasry Asfura took office in January 2026.
+Kyrgyzstan|Populist Conservatism|Japarov administration|3 -4 5 4 2 1 6 4 4 5 2 2 2 2 -2 2|Kyrgyzstan was long the most open country in Central Asia, and protests removed presidents in 2005, 2010 and 2020. Sadyr Japarov then moved power from parliament to the presidency. His government has nationalized the largest gold mine and tightened rules for media and civic groups.
+Madagascar|Military Authoritarianism|Randrianirina administration|2 -4 5 5 3 2 5 5 5 2 2 4 2 0 5 1|Youth protests over power and water shortages shook Madagascar in 2025. An army unit then joined them, and Colonel Michael Randrianirina took power in October. The island is known for unique wildlife and vanilla and has very high poverty.
+Maldives|Religious Nationalism|People’s National Congress|3 -3 7 4 1 1 6 1 6 4 6 9 -2 3 -3 -1|Every citizen of the Maldives must be Muslim under its constitution. The islands have held multiparty elections since 2008, with setbacks. President Mohamed Muizzu, elected in 2023, asked Indian troops to leave and built closer ties with China. Tourism drives the economy.
+Mali|Military Authoritarianism|Goïta administration|-2 -8 6 -3 -2 -3 7 8 7 6 3 5 3 -1 3 8|Colonel Assimi Goïta took power through coups in 2020 and 2021. His government expelled French troops, hired Russian fighters and left the regional bloc ECOWAS. It dissolved political parties in 2025 while jihadist groups kept gaining ground.
+Mauritius|Welfare Capitalism|Alliance du Changement|6 3 2 4 4 5 4 -4 1 3 -1 1 0 4 -4 -7|Mauritius combines open trade and finance with free health care, free education and public pensions. The island has no regular army. Voters gave the opposition alliance nearly every seat in 2024, making Navin Ramgoolam prime minister again.
+Myanmar|Militaristic Oligarchy|Military-led government|-2 -9 6 -1 -1 -3 8 9 9 9 9 4 4 0 4 10|The army overthrew Myanmar’s elected government in February 2021 and jailed Aung San Suu Kyi. Civil war followed, with resistance groups holding much of the country. Elections held from December 2025 excluded the main opposition. The army’s earlier attacks drove out most Rohingya.
+Nicaragua|Sandinismo|Sandinista National Liberation Front|0 -9 4 2 -2 -2 9 9 7 8 2 1 4 0 -4 4|Daniel Ortega helped lead the 1979 revolution and returned to the presidency in 2007. He and Rosario Murillo, his wife and co-president, have jailed or exiled opponents, closed thousands of organizations and clashed with the Catholic Church. Social programs and private business continue under tight control.
+Oman|Monarchist Developmentalism|Sultanate of Oman|4 -7 6 6 -1 2 8 8 5 7 4 7 4 4 -4 3|The sultan of Oman holds nearly all power, with an elected council that mainly advises. Oil income has paid for schools, health care and roads since 1970. Oman stays neutral in regional conflicts and often hosts talks between rivals such as Iran and the United States.
+Paraguay|Conservatism|Colorado Party|4 1 7 4 5 4 2 -3 5 2 2 5 6 1 4 0|The Colorado Party has governed Paraguay for most of the time since 1947, including the Stroessner dictatorship. Taxes and social spending are low, and the constitution defines marriage as between a man and a woman. Soy, cattle and hydropower lead the economy.
+São Tomé & Príncipe|Democratic Liberalism|Semi-presidential government|2 4 3 5 2 1 3 -5 1 0 0 3 0 0 1 -5|These two islands gained independence from Portugal in 1975 and adopted multiparty democracy in 1990. Power has changed hands through elections many times. Cocoa, fishing and foreign aid support a small economy.
+Senegal|African Nationalism|PASTEF|1 2 6 1 2 0 3 -4 3 1 -1 4 2 3 0 1|Senegal has never had a military coup. Voters elected Bassirou Diomaye Faye in 2024, days after he left prison, on a promise to assert economic independence and renegotiate oil and gas contracts. French troops left in 2025. The constitution is secular in a mostly Muslim country.
+Seychelles|Social Democracy|United Seychelles|4 2 2 5 0 1 4 -3 2 2 1 2 -4 2 -6 -4|Seychelles has Africa’s highest income per person, along with free health care and schooling. United Seychelles, once the only legal party, lost power in 2020 and won it back in 2025 under Patrick Herminie. Nearly a third of its waters are protected.
+Solomon Islands|Centrism|Coalition government|2 3 4 5 3 2 -3 -4 2 -1 2 6 2 -2 3 -6|Solomon Islands is a parliamentary democracy with weak parties and shifting coalitions. Most land belongs to clans. The country has no army and signed a security agreement with China in 2022, which worried Australia and the United States.
+South Sudan|Military Authoritarianism|Transitional government|1 -9 6 0 1 -1 3 9 9 7 5 4 6 -3 7 8|South Sudan separated from Sudan in 2011 and fell into civil war two years later. The 2018 peace deal is fragile, and planned elections have been postponed several times. Nearly all government income comes from oil, and aid agencies provide many basic services.
+Suriname|Left-Wing Nationalism|National Democratic Party coalition|2 3 1 5 -1 0 4 -5 2 0 -4 0 3 1 -2 -4|Suriname is home to people of Indian, African, Javanese, Indigenous and Chinese descent. Jennifer Geerlings-Simons became its first woman president in 2025. Forest covers more than 90 percent of the country, and large offshore oil fields are being developed.
+Tajikistan|Modernizing Authoritarianism|Rahmon administration|1 -9 4 5 -2 -2 9 9 7 9 6 -4 3 0 2 3|Emomali Rahmon has led Tajikistan since 1992, through a civil war that ended in 1997. The state bans the main Islamic party, restricts beards and headscarves and jails critics. Money sent home by workers in Russia makes up a large share of the economy.
+Timor-Leste|Civic Nationalism|CNRT and Democratic Party coalition|2 4 3 4 -1 0 3 -6 0 -1 0 4 1 0 -4 -4|Timor-Leste regained independence in 2002 after 24 years of Indonesian occupation. It is among Southeast Asia’s most democratic countries. An oil and gas fund pays for most public spending. It joined ASEAN in 2025.
+Togo|Authoritarian Developmentalism|Union for the Republic|4 -6 4 3 2 2 7 7 6 6 1 1 3 3 3 4|The Gnassingbé family has ruled Togo since 1967. A 2024 constitution ended direct presidential elections and let Faure Gnassingbé stay on as head of government without term limits. The port of Lomé is one of West Africa’s busiest.
+Trinidad & Tobago|Centrism|United National Congress|3 2 1 4 0 1 4 -6 5 3 0 1 5 2 -4 -2|Oil and natural gas made Trinidad and Tobago one of the Caribbean’s wealthier states. It is a parliamentary republic with free university places for many citizens. High murder rates led to states of emergency in 2024 and 2025. Kamla Persad-Bissessar returned as prime minister in 2025.
+Uganda|Authoritarian Developmentalism|National Resistance Movement|3 -7 8 -3 4 3 6 7 7 7 -3 6 3 2 4 7|Yoweri Museveni has led Uganda since his rebel army won power in 1986. Opposition leaders are often arrested. A 2023 law punishes same-sex relations, in some cases with death. Uganda also hosts more refugees than any other African country and lets them work and move freely.
+Uzbekistan|Modernizing Authoritarianism|Mirziyoyev administration|2 -7 4 4 -1 1 8 8 5 7 4 -4 3 4 -3 3|Shavkat Mirziyoyev took over after Islam Karimov died in 2016. He freed the currency, ended state-run forced labor in the cotton harvest and opened the country to visitors and investors. Real opposition parties are still barred, and a 2023 referendum allowed him to stay longer.
+Vanuatu|Communitarianism|Coalition government|1 4 4 5 1 0 -3 -4 0 -2 1 5 -6 -2 1 -7|Vanuatu gained independence from Britain and France in 1980. Land belongs to customary owners, and village chiefs settle many disputes. The country has no army. It led the campaign that brought climate duties before the International Court of Justice.
+Zambia|Liberal Conservatism|United Party for National Development|3 1 5 4 3 2 3 -2 3 2 0 6 3 1 0 -1|Zambia has changed governments through elections since 1991, and its constitution declares it a Christian nation. Hakainde Hichilema won in 2021 and restructured the country’s debt after a default. He made primary and secondary schooling free. Copper is the main export.`.split('\n')){
+  const [name,label,government,numbers,description]=row.split('|'),e=need(n=>placeProfiles.find(p=>p.name===n&&p.type==='country'),name,'country'),v=numbers.split(' ').map(Number),position=idea(label).position;
+  if(v.length!==16||!v.every(Number.isFinite))throw Error('1.3 scores: '+name);
+  for(const k of ['measure10','geo10','source10','reason103'])delete e[k];
+  Object.assign(e,{ideology102:label,government103:government,description,position,period:'Modern',archetype:'editorial',profileQuality:'editorial-estimate',v:v.slice()});
+  v786PlaceIdeologies[name]=label;v786PlacePositions[name]=position;final13.push([e,v]);
+  const j=newP10.indexOf(e);if(j>=0)newP10.splice(j,1)
+ }
+ // Every book now sits where its own argument points.
+ const shelves={
+  'Third Position':['The Republic'],
+  'Radical Left':['Nations and Nationalism since 1780'],
+  'Left Wing':['The Social Contract','Development as Freedom','Imagined Communities','A Vindication of the Rights of Woman','Silent Spring','The Human Use of Human Beings','The Age of Surveillance Capitalism','Small Is Beautiful','The Idea of Justice','The Law of Peoples','The City in History','Discipline and Punish','The Rebel','The Invention of Tradition','The Nation and Its Fragments','The Strange Career of Jim Crow','The Warmth of Other Suns','The Theory of the Leisure Class','The Whale and the Reactor','Code and Other Laws of Cyberspace','The Master Switch','The Attention Merchants','Weapons of Math Destruction','Automating Inequality','Race After Technology','The Uninhabitable Earth','The Limits to Growth'],
+  'Right Wing':['The Prince','Leviathan','The Wealth of Nations','The Gulag Archipelago','On War','After Virtue'],
+  'Anarchist':['Seeing Like a State','The Art of Not Being Governed','The Technological Society']
+ };
+ for(const [position,titles] of Object.entries(shelves))for(const title of titles)need(t=>books995.find(b=>b[0]===t),title,'book')[5]=position;
+ for(const b of books995)if(b[5]==='Comparative')b[5]='Center';
+}
 complete95();
 for(const e of [...newP10,...newF10]){
  const idx=e.geo10?1:0;
@@ -5799,10 +6139,95 @@ for(const e of [...newP10,...newF10]){
  for(const phases of Object.values(phases10))for(const [,,,,m] of phases)if('authority' in m)m.authority*=-1;
 }
 
+// 1.3 · Score corrections in the displayed convention. Profiles that borrowed a corrected axis from an ideology move with it.
+{
+ const order=n=>keys.indexOf(n),clamp=x=>Math.round(Math.max(-10,Math.min(10,x))*10)/10;
+ const whole=`Libertarian Paternalism|1 3 -1 2 5 1 -2 -4 -3 -4 -1 -3 0 3 -3 -3
+Leninism|-1 -8 -6 -2 -10 -9 8 8 6 8 -3 -9 4 3 -8 5
+Orthodox Marxism|0 1 -5 4 -9 -8 2 -3 -3 -2 -5 -7 1 2 -8 -3
+Gorbachevism|2 -3 -4 4 -6 -3 3 1 -2 1 -2 -7 1 4 -7 -5
+Khrushchevism|-2 -7 -4 1 -9 -8 7 8 3 6 0 -9 5 6 -8 2
+Bukharinism|-1 -7 -4 2 -5 -3 6 7 4 5 -1 -9 3 3 -7 2
+Nkrumaism|-3 -5 -3 -4 -7 -7 7 6 2 4 0 -3 3 5 -7 1
+Nyerereism|-4 -3 -3 -1 -8 -7 3 4 -1 2 0 -3 -2 0 -8 -1
+Guevarism|0 -6 -5 -6 -9 -8 5 6 1 5 -4 -6 -1 2 -8 8
+Castroism|-2 -8 -3 -6 -9 -8 8 8 4 8 -3 -5 -1 2 -9 5
+Trotskyism|2 -3 -6 -5 -9 -8 4 2 -1 2 -8 -8 1 3 -9 4
+Bordigism|0 -6 -6 4 -10 -10 8 7 1 4 -8 -8 1 2 -9 2
+Hoxhaism|-8 -10 -2 -1 -10 -10 10 10 9 10 7 -10 3 1 -8 7
+Juche|-10 -10 6 2 -10 -10 10 10 9 10 10 -9 4 1 -6 10
+Pol Pot Socialism|-10 -10 4 -4 -10 -10 10 10 10 10 10 -10 -6 -9 -2 8
+Social Market Economy|3 2 1 1 5 -1 0 -5 -1 -3 0 1 -1 2 -4 -1
+Economic Liberalism|6 3 1 1 8 8 -1 -3 1 -2 -1 0 4 5 6 -1
+Right-Wing Populism|-4 -3 6 1 5 2 2 -2 6 2 9 4 3 1 0 2`;
+ const single=`Libertarianism|welfare 8|world 7|immigration -3
+Anarcho-Capitalism|welfare 10|world 6|immigration -2|centralization -10
+Cultural Libertarianism|welfare 6
+Free Market Environmentalism|welfare 6
+Minarchism|welfare 9|world 5
+Paleolibertarianism|welfare 9|immigration 6|religion 2|justice 3|world 7
+Posadism|world -6
+Liberal Internationalism|world -3
+Internationalism|world -1
+Cosmopolitanism|world 1
+Free Trade Liberalism|democracy -4
+Classical Liberalism|economy 6|immigration -1
+Neoliberalism|economy 8|immigration -2
+Thatcherism|economy 5|welfare 6|world -5|military 5
+Reaganism|economy 5|welfare 6|immigration 1|world -7
+Blue Toryism|economy 4
+Neoconservatism|economy 5|authority -2|immigration 0|world -9
+Paleoconservatism|economy -6|markets 3|world 7|military -4
+Powellism|economy 3|world 2|immigration 10|markets 7|ownership 7
+National Libertarianism|world 3
+Fujimorism|economy 5|ownership 7|markets 6|world -1
+Pinochetism|economy 6|world 0|welfare 8
+Authoritarian Neoliberalism|economy 6
+Kemalist Nationalism|world 3
+Isolationism|military -3
+Fusionism|economy 5
+Vietnamese Socialism|world 3|economy 2
+National Socialism|religion 0
+Neo-Nazism|religion 2
+Bourgeois Socialism|markets -3|welfare -4`;
+ const linked=[[4,5,14],[7,9,6],[11,10],[10,15],[0],[0],[1,7],[1,6],[1],[1,7],[3,2],[2],[13],[12],[0],[3,1]];
+ const moved=new Map();
+ const correct=(name,change)=>{const e=lookup94.get(name);if(!e?.v)throw Error('1.3 ideology scores: '+name);const old=e.v.slice();change(e.v=e.v.slice());moved.set(name,e.v.map((x,i)=>x-old[i]))};
+ for(const row of whole.split('\n')){const [name,n]=row.split('|');correct(name,v=>n.split(' ').forEach((x,i)=>v[i]=+x))}
+ for(const row of single.split('\n')){const [name,...rest]=row.split('|');correct(name,v=>rest.forEach(p=>{const [k,x]=p.split(' ');if(order(k)<0)throw Error(k);v[order(k)]=+x}))}
+ const fresh=new Set(final13.map(([e])=>e));
+ for(const list of [historicalFigures,placeProfiles,partyProfilesV8])for(const e of list){
+  const p=e.profile986,shift=!e.measure10&&!fresh.has(e)&&p&&moved.get(p.reference);if(!shift)continue;
+  e.v=e.v.map((x,i)=>p.origin[i]==='proxy'&&Number.isFinite(x)&&shift[i]?clamp(x+shift[i]*(linked[i].some(j=>p.origin[j]!=='proxy')?.75:1)):x)
+ }
+ for(const [list,rows] of [[historicalFigures,`Errico Malatesta|welfare -9
+Élisée Reclus|welfare -9
+Nestor Makhno|welfare -9
+Pierre-Joseph Proudhon|markets 3
+John F. Kennedy|welfare -5|environment -1
+Mikhail Gorbachev|environment -2
+Kim Il Sung|welfare -6
+Kim Jong Un|welfare -4
+Muammar Gaddafi|welfare -7
+Saddam Hussein|welfare -4
+Vladimir Putin|welfare -3
+Lysander Spooner|welfare 5
+Henry David Thoreau|welfare 5
+Max Stirner|markets 2
+Mustafa Kemal Atatürk|immigration 5`],[placeProfiles,`Khmer Rouge Cambodia|welfare -2|markets -10|ownership -10|environment -6|innovation -9
+Provisional Government of Russia|welfare -3`]])for(const row of rows.split('\n')){
+  const [name,...rest]=row.split('|'),e=list.find(x=>x.name===name);if(!e)throw Error('1.3 scores: '+name);
+  e.v=e.v.slice();for(const part of rest){const [k,x]=part.split(' ');e.v[order(k)]=+x;if(e.profile986)e.profile986.origin[order(k)]='catalog'}
+ }
+ for(const [e,v,known] of final13){
+  const kind=historicalFigures.includes(e)?'figure':placeProfiles.includes(e)?'country':'party';
+  e.v=v.slice();e.originalCount977=known?.length||16;e.profile986=makeProfile986(kind,keys.map((k,i)=>!known||known.includes(i)?'catalog':'proxy'),keys.map(()=>null),e.name);e.basis95=entryBasis986(e)
+ }
+}
 const orgLabels101=['Parties','Movements','Armed Organizations','Dynastic Houses'];
 const orgSets101=[
- new Set(['Muslim Brotherhood','Antifa','Rashtriya Swayamsevak Sangh (RSS)','Proud Boys','Hizb ut-Tahrir','Black Lives Matter','MAGA Movement','Extinction Rebellion','Suffragettes (WSPU)','Iron Guard','Jacobins','Bolsheviks','British Union of Fascists','Falange Española','America First','Brazilian Integralist Action','CNT-FAI','Democratic Socialists of America','Mensheviks','Fourth International–Posadist']),
- new Set([...armed1085,'ETA','Tamil Tigers (LTTE)','Red Army Faction','Irgun','Al-Shabaab','National Liberation Army (ELN)','Taliban','Viet Cong','FARC','Provisional IRA','Hamas','Hezbollah','Atomwaffen Division','Al-Qaeda','Islamic State (ISIS)','EZLN (Zapatista Army of National Liberation)','Knights Templar']),
+ new Set(['Me Too','Fridays for Future','Yellow Vests','Landless Workers’ Movement (MST)','Effective Accelerationism (e/acc)','Muslim Brotherhood','Antifa','Rashtriya Swayamsevak Sangh (RSS)','Proud Boys','Hizb ut-Tahrir','Black Lives Matter','MAGA Movement','Extinction Rebellion','Suffragettes (WSPU)','Iron Guard','Jacobins','Bolsheviks','British Union of Fascists','Falange Española','America First','Brazilian Integralist Action','CNT-FAI','Democratic Socialists of America','Mensheviks','Fourth International–Posadist']),
+ new Set([...armed1085,'Boko Haram','Popular Front for the Liberation of Palestine','New People’s Army','Kata’ib Hezbollah','March 23 Movement (M23)','Black Hand (Serbia)','Haganah','Ustaše','Sturmabteilung (SA)','Mau Mau','ETA','Tamil Tigers (LTTE)','Red Army Faction','Irgun','Al-Shabaab','National Liberation Army (ELN)','Taliban','Viet Cong','FARC','Provisional IRA','Hamas','Hezbollah','Atomwaffen Division','Al-Qaeda','Islamic State (ISIS)','EZLN (Zapatista Army of National Liberation)','Knights Templar']),
  new Set([...houses108,'House of Grimaldi','Alaouite Dynasty','Chakri Dynasty','House of Nahyan','House of Tupou','House of Capet','Rurik Dynasty','Jagiellonian Dynasty','House of Yi','Timurid Dynasty','House of Plantagenet','House of Wittelsbach','House of Vasa','Safavid Dynasty','Nguyễn Dynasty','House of Stuart','House of Savoy','House of Braganza','Solomonic Dynasty','Pahlavi Dynasty','Imperial House of Japan','House of Hashim (Hashemites)','House of Tudor','House of Medici','Tokugawa Clan','House of Habsburg','House of Bonaparte','House of Liechtenstein','House of Romanov','House of Saud'])
 ];
 // 11.8 · Written descriptions replace the generated ones. Applied after scoring, so no score changes.
@@ -6366,6 +6791,10 @@ function mapScale985(countries,position){
  const colors=mapPalette985(position),span=high-low,equal=span<1e-9;
  const index=value=>equal?3:Math.max(0,Math.min(6,Math.round(6*(value-low)/span)));
  return {colors,low,high,equal,index};
+}
+{
+ const north=land95.find(r=>r[0]==='CY-N'),parts=north&&north[3].split(/(?<=Z)/);
+ if(parts?.length===2&&!land95.some(r=>r[0]==='CY')){north[3]=parts[0];land95.push(['CY','Cyprus','Europe',parts[1]])}
 }
 function drawMap95(places,scores=result94,position='Center'){
  const root=$('map95'),tabs=elV8('div','r85-tabs'),intro=elV8('p','intro95'),stage=elV8('div','stage95'),tip=elV8('span','tip95'),ranks=elV8('div','ranks95');
